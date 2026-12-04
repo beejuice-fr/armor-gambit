@@ -63,11 +63,11 @@ function renderPanel(){
  if(activeTab !== 'light' || activeCountry !== 'ussr'){panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;}
  panel.innerHTML = \`
   <div class="vehicle-table-wrap"><table class="vehicle-table">
-   <thead><tr><th>Картинка</th><th>Название</th></tr></thead><tbody>
+   <thead><tr><th>Название танка</th><th>Фотография</th></tr></thead><tbody>
     \${sovietLightTanks.map((tank)=>\`
-     <tr><td><a class="vehicle-image-link" href="\${tank.source}" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник изображения: \${tank.name}">
+     <tr><td><div class="vehicle-name">\${tank.name}</div></td><td><a class="vehicle-image-link" href="\${tank.source}" target="_blank" rel="noopener noreferrer" aria-label="Открыть фотографию и её источник: \${tank.name}">
       <img class="vehicle-image" src="\${proxyImage(tank.img)}" data-original="\${tank.img}" alt="\${tank.name}" loading="lazy" referrerpolicy="no-referrer">
-     </a></td><td><div class="vehicle-name">\${tank.name}</div></td></tr>\`).join('')}
+     </a></td></tr>\`).join('')}
    </tbody></table></div>\`;
  panel.querySelectorAll('.vehicle-image').forEach(img=>img.addEventListener('error',function(){
   if(this.dataset.retried!=='direct'){this.dataset.retried='direct';this.src=this.dataset.original;}
