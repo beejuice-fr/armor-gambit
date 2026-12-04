@@ -9,14 +9,14 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#303632 0,#171c1d 45%,#101314 100%);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
 .shell{max-width:1180px;margin:auto;padding:34px 22px 60px}header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase}h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:8px 0;letter-spacing:.035em;text-transform:uppercase}.subtitle{color:var(--muted);max-width:650px}.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);overflow-x:auto}.tab{appearance:none;border:1px solid transparent;border-bottom:0;background:transparent;color:var(--muted);padding:13px 20px;cursor:pointer;font:600 14px Inter,Segoe UI,Arial,sans-serif;white-space:nowrap}.tab[aria-selected=true]{color:var(--text);background:var(--panel);border-color:var(--line);position:relative}.tab[aria-selected=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--gold)}.country-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 14px;background:rgba(27,32,34,.48);border:1px solid rgba(58,66,66,.45);border-top:0}.filter-label{color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-right:5px}.filter{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--muted);padding:7px 14px;border-radius:2px;cursor:pointer;font:600 12px Inter,Segoe UI,Arial,sans-serif;transition:background .15s,border-color .15s,color .15s}.filter:hover{border-color:#81704d;color:var(--text)}.filter[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#29271f;box-shadow:inset 0 -2px 0 var(--gold)}.empty-panel{min-height:340px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0}
 .vehicle-table-wrap{padding:18px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0;overflow-x:auto}
-.vehicle-table{width:100%;border-collapse:collapse;min-width:420px}
+.vehicle-table{width:100%;border-collapse:collapse;min-width:560px}
 .vehicle-table th{padding:0 16px 12px;text-align:left;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--line)}
 .vehicle-table td{padding:12px 16px;border-bottom:1px solid rgba(58,66,66,.58);vertical-align:middle}
 .vehicle-table tr:last-child td{border-bottom:0}
 .vehicle-image-link{display:block;width:190px;height:104px;background:#121718;border:1px solid #343d3d;overflow:hidden}
 .vehicle-image{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s,opacity .2s}
 .vehicle-image-link:hover .vehicle-image{transform:scale(1.045);opacity:.9}
-.vehicle-name{font-size:16px;font-weight:650;letter-spacing:.015em}
+.vehicle-name{font-size:16px;font-weight:650;letter-spacing:.015em}.vehicle-mass{font-size:16px;font-weight:650;color:var(--gold);font-variant-numeric:tabular-nums}.mass-sources{font-size:10px;color:var(--muted);margin-top:4px}.mass-sources a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}.mass-sources a:hover{color:var(--gold)}
 .vehicle-index{display:block;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
 .empty-message{min-height:320px;display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;padding:30px}
 @media(max-width:700px){.vehicle-table-wrap{padding:10px}.vehicle-table td{padding:9px 8px}.vehicle-image-link{width:140px;height:82px}.vehicle-name{font-size:14px}}
@@ -40,20 +40,244 @@
 </div>
 <script>
 const sovietLightTanks = [
- {name:"МС-1 (Т-18)",period:"1928 · устаревший к началу войны",img:"https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-18_tanks"},
- {name:"Т-26",period:"1931–1941 · лёгкий танк сопровождения",img:"https://www.kskdivniy.ru/upload/photos/1582644007.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/"},
- {name:"БТ-2",period:"1932 · быстроходный танк",img:"https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",source:"https://commons.wikimedia.org/wiki/Category:BT-2_tanks"},
- {name:"БТ-5",period:"1933 · быстроходный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",source:"https://commons.wikimedia.org/wiki/Category:BT-5_tanks"},
- {name:"БТ-7",period:"1935 · быстроходный танк",img:"https://www.kskdivniy.ru/upload/photos/1651735525.jpg",source:"https://www.kskdivniy.ru/museum/eksponaty/bt-7/"},
- {name:"БТ-7М (БТ-8)",period:"1938 · модернизация БТ-7",img:"https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",source:"https://www.globalsecurity.org/military/world/russia/bt-7m.htm"},
- {name:"Т-37А",period:"1933–1936 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",source:"https://commons.wikimedia.org/wiki/File:T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum,_Kubinka_(26645904419).jpg"},
- {name:"Т-38",period:"1936–1939 · плавающий разведывательный танк",img:"https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-38_tanks"},
- {name:"Т-40",period:"1940–1941 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-40_tanks"},
- {name:"Т-30",period:"1941 · сухопутный вариант Т-40",img:"https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",source:"https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv"},
- {name:"Т-50",period:"1941 · лёгкий танк сопровождения",img:"https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/"},
- {name:"Т-60",period:"1941–1943 · лёгкий танк-разведчик",img:"https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-60_tanks"},
- {name:"Т-70",period:"1942–1943 · лёгкий танк",img:"https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",source:"https://commons.wikimedia.org/wiki/Category:T-70_tanks"},
- {name:"Т-80",period:"1943 · лёгкий танк с двухместной башней",img:"https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/"}
+ {
+  "name": "МС-1 (Т-18)",
+  "mass": "5,5–5,9 т",
+  "note": "разные серии",
+  "refs": [
+   [
+    "Музей Победы",
+    "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
+   ],
+   [
+    "Энциклопедия России",
+    "https://encyclopaedia-russia.ru/vooruzheniya/ms-1/"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:T-18_tanks"
+ },
+ {
+  "name": "Т-26",
+  "mass": "9,4–9,75 т",
+  "note": "однобашенный обр. 1933–1937 гг.",
+  "refs": [
+   [
+    "Музей Победы",
+    "https://victorymuseum.ru/about/museum-collection/armament/legkiy-odnobashennyy-tank-t-26-obraztsa-1933-g/"
+   ],
+   [
+    "Отечественные бронированные машины, т. 1",
+    "https://djvu.online/file/YNoJqNzKvDciK"
+   ]
+  ],
+  "img": "https://www.kskdivniy.ru/upload/photos/1582644007.jpg",
+  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/"
+ },
+ {
+  "name": "БТ-2",
+  "mass": "11–11,3 т",
+  "note": "разброс в справочниках",
+  "refs": [
+   [
+    "Танки БТ — таблица ТТХ",
+    "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/13.html"
+   ],
+   [
+    "Бронеколлекция № 1/1996",
+    "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:BT-2_tanks"
+ },
+ {
+  "name": "БТ-5",
+  "mass": "11,5–11,6 т",
+  "note": "в зависимости от серии",
+  "refs": [
+   [
+    "Бронеколлекция № 1/1996",
+    "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+   ],
+   [
+    "Отечественные бронированные машины, т. 1",
+    "https://djvu.online/file/YNoJqNzKvDciK"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:BT-5_tanks"
+ },
+ {
+  "name": "БТ-7",
+  "mass": "13–13,9 т",
+  "note": "зависит от модификации",
+  "refs": [
+   [
+    "Музей Победы",
+    "https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"
+   ],
+   [
+    "Бронеколлекция № 5/1996",
+    "https://ru.djvu.online/file/XKaAwJFJbMRYL"
+   ]
+  ],
+  "img": "https://www.kskdivniy.ru/upload/photos/1651735525.jpg",
+  "source": "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
+ },
+ {
+  "name": "БТ-7М (БТ-8)",
+  "mass": "14,65 т",
+  "note": "",
+  "refs": [
+   [
+    "Отечественные бронированные машины, т. 1",
+    "https://djvu.online/file/YNoJqNzKvDciK"
+   ],
+   [
+    "Музей отечественной военной истории",
+    "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
+   ]
+  ],
+  "img": "https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",
+  "source": "https://www.globalsecurity.org/military/world/russia/bt-7m.htm"
+ },
+ {
+  "name": "Т-37А",
+  "mass": "3,2 т",
+  "note": "",
+  "refs": [
+   [
+    "Обозрение отечественной бронетанковой техники",
+    "https://djvu.online/file/MkKnN2vWVJ6Fk"
+   ],
+   [
+    "Бронеколлекция № 1/1995",
+    "https://djvu.online/file/TCPPyKoeJp2UF"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum,_Kubinka_(26645904419).jpg"
+ },
+ {
+  "name": "Т-38",
+  "mass": "3,3 т",
+  "note": "",
+  "refs": [
+   [
+    "Бронетанковая техника Красной Армии 1939–1945",
+    "https://djvu.online/file/vQgUWx7DpY2wH"
+   ],
+   [
+    "М. Барятинский — Бронетанковая техника Красной Армии",
+    "https://loveread.ec/read_book.php?id=77237&p=8"
+   ]
+  ],
+  "img": "https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:T-38_tanks"
+ },
+ {
+  "name": "Т-40",
+  "mass": "5,5 т",
+  "note": "",
+  "refs": [
+   [
+    "Бронетанковая техника Красной Армии 1939–1945",
+    "https://djvu.online/file/vQgUWx7DpY2wH"
+   ],
+   [
+    "Лёгкие танки семейства Т-40",
+    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:T-40_tanks"
+ },
+ {
+  "name": "Т-30",
+  "mass": "5,5–5,6 т",
+  "note": "разброс в справочниках",
+  "refs": [
+   [
+    "Лёгкие танки семейства Т-40",
+    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+   ],
+   [
+    "Танки — смертники Великой Отечественной",
+    "https://ru.djvu.online/file/E0anyR6xJaoX0"
+   ]
+  ],
+  "img": "https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",
+  "source": "https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv"
+ },
+ {
+  "name": "Т-50",
+  "mass": "14–14,5 т",
+  "note": "",
+  "refs": [
+   [
+    "Обозрение отечественной бронетанковой техники",
+    "https://djvu.online/file/MkKnN2vWVJ6Fk"
+   ],
+   [
+    "Отечественные бронированные машины, т. 1",
+    "https://djvu.online/file/YNoJqNzKvDciK"
+   ]
+  ],
+  "img": "https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",
+  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/"
+ },
+ {
+  "name": "Т-60",
+  "mass": "5,8–6,5 т",
+  "note": "масса менялась по годам выпуска и усилению брони",
+  "refs": [
+   [
+    "Танки — смертники Великой Отечественной",
+    "https://ru.djvu.online/file/E0anyR6xJaoX0"
+   ],
+   [
+    "Отечественные бронированные машины, т. 2",
+    "https://djvu.online/file/q6KgbMQ3EjNmr"
+   ]
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",
+  "source": "https://commons.wikimedia.org/wiki/Category:T-60_tanks"
+ },
+ {
+  "name": "Т-70",
+  "mass": "9,2 т",
+  "note": "",
+  "refs": [
+   [
+    "Обозрение отечественной бронетанковой техники",
+    "https://djvu.online/file/MkKnN2vWVJ6Fk"
+   ],
+   [
+    "Бронетанковая техника Красной Армии 1939–1945",
+    "https://djvu.online/file/vQgUWx7DpY2wH"
+   ]
+  ],
+  "img": "https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",
+  "source": "https://commons.wikimedia.org/wiki/Category:T-70_tanks"
+ },
+ {
+  "name": "Т-80",
+  "mass": "11,3–11,6 т",
+  "note": "в источниках приводятся разные значения",
+  "refs": [
+   [
+    "Танки — смертники Великой Отечественной",
+    "https://ru.djvu.online/file/E0anyR6xJaoX0"
+   ],
+   [
+    "Отечественные бронированные машины, т. 2",
+    "https://djvu.online/file/q6KgbMQ3EjNmr"
+   ]
+  ],
+  "img": "https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",
+  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/"
+ }
 ];
 const panel=document.getElementById("panel");
 let activeTab="light", activeCountry="ussr";
@@ -62,9 +286,9 @@ function renderPanel(){
   panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;
  }
  const rows=sovietLightTanks.map(function(tank){
-  return '<tr><td><div class="vehicle-name">'+tank.name+'</div><span class="vehicle-index">'+tank.period+'</span></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
+  return '<tr><td><div class="vehicle-name">'+tank.name+'</div></td><td><div class="vehicle-mass">'+tank.mass+'</div><div class="mass-sources">Источники: '+tank.refs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div>'+(tank.note?'<span class="vehicle-index">'+tank.note+'</span>':'')+'</td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
  }).join("");
- panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+ panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Боевая масса</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
  panel.querySelectorAll(".vehicle-image").forEach(function(img){
   img.addEventListener("error",function(){this.alt="Фотография недоступна: "+this.alt;this.parentElement.textContent="Фото недоступно";});
  });
