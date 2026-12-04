@@ -9,7 +9,7 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#303632 0,#171c1d 45%,#101314 100%);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
 .shell{max-width:1180px;margin:auto;padding:34px 22px 60px}header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase}h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:8px 0;letter-spacing:.035em;text-transform:uppercase}.subtitle{color:var(--muted);max-width:650px}.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);overflow-x:auto}.tab{appearance:none;border:1px solid transparent;border-bottom:0;background:transparent;color:var(--muted);padding:13px 20px;cursor:pointer;font:600 14px Inter,Segoe UI,Arial,sans-serif;white-space:nowrap}.tab[aria-selected=true]{color:var(--text);background:var(--panel);border-color:var(--line);position:relative}.tab[aria-selected=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--gold)}.country-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 14px;background:rgba(27,32,34,.48);border:1px solid rgba(58,66,66,.45);border-top:0}.filter-label{color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-right:5px}.filter{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--muted);padding:7px 14px;border-radius:2px;cursor:pointer;font:600 12px Inter,Segoe UI,Arial,sans-serif;transition:background .15s,border-color .15s,color .15s}.filter:hover{border-color:#81704d;color:var(--text)}.filter[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#29271f;box-shadow:inset 0 -2px 0 var(--gold)}.empty-panel{min-height:340px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0}
 .vehicle-table-wrap{padding:18px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0;overflow-x:auto}
-.vehicle-table{width:100%;border-collapse:collapse;min-width:1180px}.armament-cell{min-width:250px;max-width:340px;white-space:normal;line-height:1.45}.armament-description{color:var(--text);font-size:14px;line-height:1.65;margin:0 0 8px}
+.vehicle-table{width:100%;border-collapse:collapse;min-width:1180px}.armament-list{list-style:none;counter-reset:armament;margin:0;padding:0;min-width:235px;max-width:340px;display:grid;gap:5px}.armament-list li{counter-increment:armament;display:grid;grid-template-columns:18px minmax(0,1fr);gap:7px;align-items:start;color:var(--text);font-size:12px;line-height:1.4}.armament-list li::before{content:counter(armament);display:grid;place-items:center;width:17px;height:17px;border:1px solid rgba(185,154,98,.55);border-radius:50%;color:var(--gold);font-size:10px;font-weight:700;line-height:1}.armament-description{color:var(--text);font-size:14px;line-height:1.65;margin:0 0 8px}
 .vehicle-table th{padding:0 16px 12px;text-align:left;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--line)}
 .vehicle-table td{padding:12px 16px;border-bottom:1px solid rgba(58,66,66,.58);vertical-align:middle}
 .vehicle-table tr:last-child td{border-bottom:0}.vehicle-row{cursor:pointer;transition:background .15s}.vehicle-row:hover{background:rgba(185,154,98,.07)}.vehicle-row:focus{outline:1px solid var(--gold);outline-offset:-2px}.vehicle-detail{padding:20px;background:rgba(27,32,34,.34);border:1px solid rgba(58,66,66,.55);border-top:0}.detail-nav{display:flex;align-items:center;gap:14px;padding:0 0 18px;border-bottom:1px solid var(--line);margin-bottom:20px}.back-button{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--text);padding:9px 14px;cursor:pointer;font:600 12px Inter,Segoe UI,Arial,sans-serif}.back-button:hover{border-color:var(--gold);color:var(--gold)}.detail-kicker{color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.detail-heading{font-size:clamp(24px,4vw,36px);margin:2px 0 0}.detail-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:22px;align-items:start}.detail-photo{width:100%;height:300px;object-fit:cover;background:#121718;border:1px solid var(--line)}.detail-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.detail-stat{padding:14px;background:#171c1d;border:1px solid rgba(58,66,66,.7)}.detail-stat-label{color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.detail-stat-value{font-size:19px;color:var(--gold);font-weight:650;margin-top:4px}.detail-note{color:var(--muted);font-size:11px;margin-top:5px}.detail-section{margin-top:24px}.detail-section h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}.detail-sources{display:flex;flex-wrap:wrap;gap:8px}.detail-sources a{color:var(--muted);font-size:12px;border:1px solid var(--line);padding:6px 9px;text-decoration:none}.detail-sources a:hover{color:var(--gold);border-color:var(--gold)}.gallery-section{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:14px}.gallery-head h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0}.gallery-subtitle{color:var(--muted);font-size:11px;margin-top:5px}.gallery-controls{display:flex;gap:6px;flex-wrap:wrap}.gallery-filter{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--muted);padding:7px 11px;cursor:pointer;font:600 11px Inter,Segoe UI,Arial,sans-serif}.gallery-filter[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#29271f}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}.gallery-card{display:block;min-width:0;background:#171c1d;border:1px solid rgba(58,66,66,.75);color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}.gallery-card:hover{border-color:var(--gold);transform:translateY(-2px)}.gallery-card img{display:block;width:100%;height:145px;object-fit:cover;background:#101314}.gallery-caption{padding:8px 10px;color:var(--muted);font-size:10px;line-height:1.4;overflow-wrap:anywhere}.gallery-status{color:var(--muted);font-size:12px;padding:18px 0}.gallery-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.gallery-links a{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:7px 10px;text-decoration:none}.gallery-links a:hover{color:var(--gold);border-color:var(--gold)}@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-card img{height:120px}}@media(max-width:700px){.detail-hero{grid-template-columns:1fr}.detail-photo{height:220px}.detail-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -99,6 +99,10 @@ const sovietLightTanks = [
          "Музей отечественной военной истории — МС-1",
          "https://www.kskdivniy.ru/museum/eksponaty/tank-ms-1-t-18/"
        ]
+     ],
+     "armamentItems": [
+       "37-мм пушка Гочкиса / ПС-1",
+       "6,5-мм пулемёт Фёдорова или 7,62-мм ДТ"
      ]
    },
    {
@@ -160,6 +164,11 @@ const sovietLightTanks = [
          "History of War — T-26",
          "https://www.historyofwar.org/articles/weapons_t-26_light_tank.html"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20К (однобашенные)",
+       "37-мм пушка (ранние варианты)",
+       "7,62-мм пулемёты ДТ (двухбашенные — 2 шт.)"
      ]
    },
    {
@@ -221,6 +230,11 @@ const sovietLightTanks = [
          "Музей отечественной военной истории — БТ-2",
          "https://www.kskdivniy.ru/museum/eksponaty/bot-bt-2/"
        ]
+     ],
+     "armamentItems": [
+       "37-мм пушка Б-3 (5К)",
+       "7,62-мм пулемёт ДТ",
+       "Спаренные пулемёты ДА-2 (пулемётный вариант)"
      ]
    },
    {
@@ -282,6 +296,10 @@ const sovietLightTanks = [
          "Павлов, Желтов — Танки БТ, вооружение БТ-5",
          "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/06.html"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20К",
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -343,6 +361,11 @@ const sovietLightTanks = [
          "Павлов, Желтов — Танки БТ",
          "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/10.html"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20К",
+       "7,62-мм пулемёт ДТ",
+       "76,2-мм пушка КТ-28 (БТ-7А)"
      ]
    },
    {
@@ -404,6 +427,10 @@ const sovietLightTanks = [
          "Отечественные бронированные машины, т. 1",
          "https://djvu.online/file/YNoJqNzKvDciK"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20К",
+       "7,62-мм пулемёты ДТ (2–3 шт.)"
      ]
    },
    {
@@ -465,6 +492,9 @@ const sovietLightTanks = [
          "Обозрение отечественной бронетанковой техники",
          "https://djvu.online/file/MkKnN2vWVJ6Fk"
        ]
+     ],
+     "armamentItems": [
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -526,6 +556,9 @@ const sovietLightTanks = [
          "Battlefield.ru — 20-мм пушка ТНШ",
          "https://battlefield.ru/ru/tank-armaments/35-small-calibres/104-20mm-tnsh.html"
        ]
+     ],
+     "armamentItems": [
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -587,6 +620,10 @@ const sovietLightTanks = [
          "Отечественные бронированные машины, т. 2",
          "https://djvu.online/file/q6KgbMQ3EjNmr"
        ]
+     ],
+     "armamentItems": [
+       "12,7-мм пулемёт ДШК",
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -644,6 +681,11 @@ const sovietLightTanks = [
          "The Russian Battlefield — пушка ТНШ",
          "https://battlefield.ru/ru/tank-armaments/35-small-calibres/104-20mm-tnsh.html"
        ]
+     ],
+     "armamentItems": [
+       "12,7-мм пулемёт ДШК (ранние машины)",
+       "20-мм пушка ШВАК-Т / ТНШ (часть поздних машин)",
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -705,6 +747,10 @@ const sovietLightTanks = [
          "Отечественные бронированные машины, т. 1",
          "https://djvu.online/file/YNoJqNzKvDciK"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка",
+       "7,62-мм пулемёты ДТ (2 шт.)"
      ]
    },
    {
@@ -766,6 +812,10 @@ const sovietLightTanks = [
          "Оружие Победы — Т-60",
          "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"
        ]
+     ],
+     "armamentItems": [
+       "20-мм пушка ТНШ-1",
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -827,6 +877,10 @@ const sovietLightTanks = [
          "Армия России — Т-70",
          "https://arms-russia.ru/armiya-rossii/tanki/t-70/"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20К",
+       "7,62-мм пулемёт ДТ"
      ]
    },
    {
@@ -888,6 +942,10 @@ const sovietLightTanks = [
          "Бронеколлекция № 1/1995 — Т-80",
          "https://ru.djvu.online/file/gL1CuJs9GDoAM"
        ]
+     ],
+     "armamentItems": [
+       "45-мм пушка 20-КМ",
+       "7,62-мм пулемёт ДТ"
      ]
    }
  ];
@@ -955,7 +1013,7 @@ function renderPanel(){
   panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;
  }
  const rows=sovietLightTanks.map(function(tank,index){
-  return '<tr class="vehicle-row" data-tank-index="'+index+'" tabindex="0" role="button" aria-label="Открыть карточку: '+tank.name+'"><td><div class="vehicle-name">'+tank.name+'</div></td><td><div class="vehicle-mass">'+tank.mass+'</div><div class="mass-sources">Источники: '+tank.refs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div>'+(tank.note?'<span class="vehicle-index">'+tank.note+'</span>':'')+'</td><td><div class="vehicle-mass">'+tank.speed+'</div><div class="mass-sources">Источники: '+tank.speedRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.speedNote+'</span></td><td><div class="vehicle-mass">'+tank.armor+'</div><div class="mass-sources">Источники: '+tank.armorRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.armorNote+'</span></td><td><div class="vehicle-mass armament-cell">'+tank.armament+'</div><div class="mass-sources">Источники: '+tank.armamentRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
+  return '<tr class="vehicle-row" data-tank-index="'+index+'" tabindex="0" role="button" aria-label="Открыть карточку: '+tank.name+'"><td><div class="vehicle-name">'+tank.name+'</div></td><td><div class="vehicle-mass">'+tank.mass+'</div><div class="mass-sources">Источники: '+tank.refs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div>'+(tank.note?'<span class="vehicle-index">'+tank.note+'</span>':'')+'</td><td><div class="vehicle-mass">'+tank.speed+'</div><div class="mass-sources">Источники: '+tank.speedRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.speedNote+'</span></td><td><div class="vehicle-mass">'+tank.armor+'</div><div class="mass-sources">Источники: '+tank.armorRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.armorNote+'</span></td><td><ol class="armament-list">'+tank.armamentItems.map(function(item){return '<li>'+item+'</li>';}).join('')+'</ol><div class="mass-sources">Источники: '+tank.armamentRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
  }).join("");
  panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Боевая масса</th><th>Максимальная скорость</th><th>Бронирование (лоб / борт / корма)</th><th>Вооружение</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
  panel.querySelectorAll('.vehicle-row').forEach(function(row){
