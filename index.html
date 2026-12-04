@@ -497,19 +497,19 @@ const panel=document.getElementById("panel");
 let activeTab="light", activeCountry="ussr", selectedTank=null;
 
 const tankGallerySearch = {
- "МС-1 (Т-18)":{photos:'T-18 MS-1 Soviet tank',drawings:'T-18 MS-1 tank drawing blueprint plan',category:'T-18_tanks'},
- "Т-26":{photos:'T-26 Soviet light tank',drawings:'T-26 Soviet tank drawing blueprint plan',category:'T-26'},
+ "МС-1 (Т-18)":{photos:'T-18 MS-1 Soviet tank',drawings:'T-18 MS-1 tank drawing blueprint plan',category:'T-18_in_the_Verkhnyaya_Pyshma_Tank_Museum'},
+ "Т-26":{photos:'T-26 Soviet light tank',drawings:'T-26 Soviet tank drawing blueprint plan',category:'T-26_Model_1933_in_the_Parola_Tank_Museum'},
  "БТ-2":{photos:'BT-2 Soviet tank',drawings:'BT-2 tank drawing blueprint plan',category:'BT-2'},
  "БТ-5":{photos:'BT-5 Soviet tank',drawings:'BT-5 tank drawing blueprint plan',category:'BT-5'},
  "БТ-7":{photos:'BT-7 Soviet tank',drawings:'BT-7 tank drawing blueprint plan',category:'BT-7'},
  "БТ-7М (БТ-8)":{photos:'BT-7M A-8 Soviet tank',drawings:'BT-7M A-8 tank drawing blueprint plan',category:'BT-7M'},
- "Т-37А":{photos:'T-37A Soviet amphibious tank',drawings:'T-37A tank drawing blueprint plan',category:'T-37A'},
- "Т-38":{photos:'T-38 Soviet amphibious tank',drawings:'T-38 tank drawing blueprint plan',category:'T-38'},
+ "Т-37А":{photos:'T-37A Soviet amphibious tank',drawings:'T-37A tank drawing blueprint plan',category:'T-37'},
+ "Т-38":{photos:'T-38 Soviet amphibious tank',drawings:'T-38 tank drawing blueprint plan',category:'T-38_in_the_Breakthrough_of_the_Siege_of_Leningrad_Museum'},
  "Т-40":{photos:'T-40 Soviet amphibious tank',drawings:'T-40 tank drawing blueprint plan',category:'T-40'},
  "Т-30":{photos:'T-30 Soviet light tank T-40 variant',drawings:'T-30 Soviet tank drawing blueprint plan',category:'T-30_in_the_Kubinka_Museum'},
- "Т-50":{photos:'T-50 Soviet light tank',drawings:'T-50 Soviet tank drawing blueprint plan',category:'T-50_tank'},
- "Т-60":{photos:'T-60 Soviet light tank',drawings:'T-60 Soviet tank drawing blueprint plan',category:'T-60'},
- "Т-70":{photos:'T-70 Soviet light tank',drawings:'T-70 Soviet tank drawing blueprint plan',category:'T-70'},
+ "Т-50":{photos:'T-50 Soviet light tank',drawings:'T-50 Soviet tank drawing blueprint plan',category:'T-50_in_the_Parola_Tank_Museum'},
+ "Т-60":{photos:'T-60 Soviet light tank',drawings:'T-60 Soviet tank drawing blueprint plan',category:'T-60_in_the_Parola_Tank_Museum'},
+ "Т-70":{photos:'T-70 Soviet light tank',drawings:'T-70 Soviet tank drawing blueprint plan',category:'T-70_in_the_Parola_Tank_Museum'},
  "Т-80":{photos:'T-80 Soviet light tank 1942 Kubinka',drawings:'T-80 Soviet light tank 1942 drawing blueprint plan',category:'T-80_light_tanks'}
 };
 function escapeGalleryText(value){return String(value||'').replace(/[&<>"']/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];});}
