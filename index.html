@@ -40,47 +40,42 @@
 </div>
 <script>
 const sovietLightTanks = [
- {name:"МС-1 (Т-18)",period:"1928 · устаревший танк, ограниченное применение в 1941 году",img:"https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-tank-ms-1-t-18/"},
- {name:"Т-26",period:"1931–1941 · лёгкий танк сопровождения пехоты",img:"https://www.kskdivniy.ru/upload/photos/1582644007.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/"},
- {name:"БТ-2",period:"1932 · быстроходный колёсно-гусеничный танк",img:"https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",source:"https://commons.wikimedia.org/wiki/File:BT-2_in_the_Kubinka_Tank_Museum_02.jpg"},
- {name:"БТ-5",period:"1933 · быстроходный колёсно-гусеничный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",source:"https://commons.wikimedia.org/wiki/File:БТ-5.jpg"},
+ {name:"МС-1 (Т-18)",period:"1928 · устаревший к началу войны",img:"https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-18_tanks"},
+ {name:"Т-26",period:"1931–1941 · лёгкий танк сопровождения",img:"https://www.kskdivniy.ru/upload/photos/1582644007.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/"},
+ {name:"БТ-2",period:"1932 · быстроходный танк",img:"https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",source:"https://commons.wikimedia.org/wiki/Category:BT-2_tanks"},
+ {name:"БТ-5",period:"1933 · быстроходный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",source:"https://commons.wikimedia.org/wiki/Category:BT-5_tanks"},
  {name:"БТ-7",period:"1935 · быстроходный танк",img:"https://www.kskdivniy.ru/upload/photos/1651735525.jpg",source:"https://www.kskdivniy.ru/museum/eksponaty/bt-7/"},
- {name:"БТ-7М (БТ-8)",period:"1938 · модернизированная версия БТ-7",img:"https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",source:"https://www.globalsecurity.org/military/world/russia/bt-7m.htm"},
- {name:"Т-37А",period:"1933–1936 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-37_tanks"},
- {name:"Т-38",period:"1936–1939 · плавающий разведывательный танк",img:"https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",source:"https://www.fahrzeugbilder.de/"},
- {name:"Т-40",period:"1940–1941 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",source:"https://commons.wikimedia.org/wiki/File:T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum,_Kubinka_(38421791881).jpg"},
- {name:"Т-30",period:"1941 · сухопутная версия семейства Т-40",img:"https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",source:"https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv"},
- {name:"Т-50",period:"1941 · лёгкий танк сопровождения пехоты",img:"https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/"},
- {name:"Т-60",period:"1941–1943 · лёгкий танк-разведчик",img:"https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",source:"https://commons.wikimedia.org/wiki/File:T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_(27191631509).jpg"},
- {name:"Т-70",period:"1942–1943 · лёгкий танк",img:"https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",source:"https://commons.wikimedia.org/wiki/File:T-70_in_the_Kubinka_Museum_pic1.JPG"},
- {name:"Т-80",period:"1943 · развитие Т-70 с двухместной башней",img:"https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/"}
+ {name:"БТ-7М (БТ-8)",period:"1938 · модернизация БТ-7",img:"https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",source:"https://www.globalsecurity.org/military/world/russia/bt-7m.htm"},
+ {name:"Т-37А",period:"1933–1936 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",source:"https://commons.wikimedia.org/wiki/File:T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum,_Kubinka_(26645904419).jpg"},
+ {name:"Т-38",period:"1936–1939 · плавающий разведывательный танк",img:"https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-38_tanks"},
+ {name:"Т-40",period:"1940–1941 · плавающий разведывательный танк",img:"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-40_tanks"},
+ {name:"Т-30",period:"1941 · сухопутный вариант Т-40",img:"https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",source:"https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv"},
+ {name:"Т-50",period:"1941 · лёгкий танк сопровождения",img:"https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/"},
+ {name:"Т-60",period:"1941–1943 · лёгкий танк-разведчик",img:"https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",source:"https://commons.wikimedia.org/wiki/Category:T-60_tanks"},
+ {name:"Т-70",period:"1942–1943 · лёгкий танк",img:"https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",source:"https://commons.wikimedia.org/wiki/Category:T-70_tanks"},
+ {name:"Т-80",period:"1943 · лёгкий танк с двухместной башней",img:"https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",source:"https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/"}
 ];
-const panel = document.getElementById('panel');
-let activeTab = 'light';
-let activeCountry = 'ussr';
-function proxyImage(url){return "https://images.weserv.nl/?url=" + encodeURIComponent(url) + "&w=600&fit=contain&output=jpg";}
+const panel=document.getElementById("panel");
+let activeTab="light", activeCountry="ussr";
 function renderPanel(){
- if(activeTab !== 'light' || activeCountry !== 'ussr'){panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;}
- panel.innerHTML = \`
-  <div class="vehicle-table-wrap"><table class="vehicle-table">
-   <thead><tr><th>Название танка</th><th>Фотография</th></tr></thead><tbody>
-    \${sovietLightTanks.map((tank)=>\`
-     <tr><td><div class="vehicle-name">\${tank.name}</div></td><td><a class="vehicle-image-link" href="\${tank.source}" target="_blank" rel="noopener noreferrer" aria-label="Открыть фотографию и её источник: \${tank.name}">
-      <img class="vehicle-image" src="\${proxyImage(tank.img)}" data-original="\${tank.img}" alt="\${tank.name}" loading="lazy" referrerpolicy="no-referrer">
-     </a></td></tr>\`).join('')}
-   </tbody></table></div>\`;
- panel.querySelectorAll('.vehicle-image').forEach(img=>img.addEventListener('error',function(){
-  if(this.dataset.retried!=='direct'){this.dataset.retried='direct';this.src=this.dataset.original;}
-  else{this.style.display='none';this.parentElement.style.background='linear-gradient(135deg,#252d2d,#14191a)';this.parentElement.setAttribute('aria-label','Изображение временно недоступно: '+this.alt);}
- }));
+ if(activeTab!=="light"||activeCountry!=="ussr"){
+  panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;
+ }
+ const rows=sovietLightTanks.map(function(tank){
+  return '<tr><td><div class="vehicle-name">'+tank.name+'</div><span class="vehicle-index">'+tank.period+'</span></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
+ }).join("");
+ panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+ panel.querySelectorAll(".vehicle-image").forEach(function(img){
+  img.addEventListener("error",function(){this.alt="Фотография недоступна: "+this.alt;this.parentElement.textContent="Фото недоступно";});
+ });
 }
-document.querySelectorAll('.tab').forEach(tab=>tab.addEventListener('click',()=>{
- document.querySelectorAll('.tab').forEach(item=>item.setAttribute('aria-selected',String(item===tab)));
+document.querySelectorAll(".tab").forEach(function(tab){tab.addEventListener("click",function(){
+ document.querySelectorAll(".tab").forEach(function(item){item.setAttribute("aria-selected",String(item===tab));});
  activeTab=tab.dataset.tab;renderPanel();
-}));
-document.querySelectorAll('.filter').forEach(filter=>filter.addEventListener('click',()=>{
- document.querySelectorAll('.filter').forEach(item=>item.setAttribute('aria-pressed',String(item===filter)));
+});});
+document.querySelectorAll(".filter").forEach(function(filter){filter.addEventListener("click",function(){
+ document.querySelectorAll(".filter").forEach(function(item){item.setAttribute("aria-pressed",String(item===filter));});
  activeCountry=filter.dataset.country;renderPanel();
-}));
+});});
 renderPanel();
 </script></body></html>
