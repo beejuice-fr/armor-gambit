@@ -9,7 +9,7 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#303632 0,#171c1d 45%,#101314 100%);color:var(--text);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
 .shell{max-width:1180px;margin:auto;padding:34px 22px 60px}header{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase}h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:8px 0;letter-spacing:.035em;text-transform:uppercase}.subtitle{color:var(--muted);max-width:650px}.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);overflow-x:auto}.tab{appearance:none;border:1px solid transparent;border-bottom:0;background:transparent;color:var(--muted);padding:13px 20px;cursor:pointer;font:600 14px Inter,Segoe UI,Arial,sans-serif;white-space:nowrap}.tab[aria-selected=true]{color:var(--text);background:var(--panel);border-color:var(--line);position:relative}.tab[aria-selected=true]:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--gold)}.country-filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:16px 14px;background:rgba(27,32,34,.48);border:1px solid rgba(58,66,66,.45);border-top:0}.filter-label{color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-right:5px}.filter{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--muted);padding:7px 14px;border-radius:2px;cursor:pointer;font:600 12px Inter,Segoe UI,Arial,sans-serif;transition:background .15s,border-color .15s,color .15s}.filter:hover{border-color:#81704d;color:var(--text)}.filter[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#29271f;box-shadow:inset 0 -2px 0 var(--gold)}.empty-panel{min-height:340px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0}
 .vehicle-table-wrap{padding:18px;background:rgba(27,32,34,.28);border:1px solid rgba(58,66,66,.45);border-top:0;overflow-x:auto}
-.vehicle-table{width:100%;border-collapse:collapse;min-width:980px}
+.vehicle-table{width:100%;border-collapse:collapse;min-width:1180px}.armament-cell{min-width:250px;max-width:340px;white-space:normal;line-height:1.45}.armament-description{color:var(--text);font-size:14px;line-height:1.65;margin:0 0 8px}
 .vehicle-table th{padding:0 16px 12px;text-align:left;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--line)}
 .vehicle-table td{padding:12px 16px;border-bottom:1px solid rgba(58,66,66,.58);vertical-align:middle}
 .vehicle-table tr:last-child td{border-bottom:0}.vehicle-row{cursor:pointer;transition:background .15s}.vehicle-row:hover{background:rgba(185,154,98,.07)}.vehicle-row:focus{outline:1px solid var(--gold);outline-offset:-2px}.vehicle-detail{padding:20px;background:rgba(27,32,34,.34);border:1px solid rgba(58,66,66,.55);border-top:0}.detail-nav{display:flex;align-items:center;gap:14px;padding:0 0 18px;border-bottom:1px solid var(--line);margin-bottom:20px}.back-button{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--text);padding:9px 14px;cursor:pointer;font:600 12px Inter,Segoe UI,Arial,sans-serif}.back-button:hover{border-color:var(--gold);color:var(--gold)}.detail-kicker{color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.detail-heading{font-size:clamp(24px,4vw,36px);margin:2px 0 0}.detail-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:22px;align-items:start}.detail-photo{width:100%;height:300px;object-fit:cover;background:#121718;border:1px solid var(--line)}.detail-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.detail-stat{padding:14px;background:#171c1d;border:1px solid rgba(58,66,66,.7)}.detail-stat-label{color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.detail-stat-value{font-size:19px;color:var(--gold);font-weight:650;margin-top:4px}.detail-note{color:var(--muted);font-size:11px;margin-top:5px}.detail-section{margin-top:24px}.detail-section h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}.detail-sources{display:flex;flex-wrap:wrap;gap:8px}.detail-sources a{color:var(--muted);font-size:12px;border:1px solid var(--line);padding:6px 9px;text-decoration:none}.detail-sources a:hover{color:var(--gold);border-color:var(--gold)}.gallery-section{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:14px}.gallery-head h3{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0}.gallery-subtitle{color:var(--muted);font-size:11px;margin-top:5px}.gallery-controls{display:flex;gap:6px;flex-wrap:wrap}.gallery-filter{appearance:none;border:1px solid var(--line);background:#171c1d;color:var(--muted);padding:7px 11px;cursor:pointer;font:600 11px Inter,Segoe UI,Arial,sans-serif}.gallery-filter[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:#29271f}.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}.gallery-card{display:block;min-width:0;background:#171c1d;border:1px solid rgba(58,66,66,.75);color:var(--text);text-decoration:none;transition:border-color .15s,transform .15s}.gallery-card:hover{border-color:var(--gold);transform:translateY(-2px)}.gallery-card img{display:block;width:100%;height:145px;object-fit:cover;background:#101314}.gallery-caption{padding:8px 10px;color:var(--muted);font-size:10px;line-height:1.4;overflow-wrap:anywhere}.gallery-status{color:var(--muted);font-size:12px;padding:18px 0}.gallery-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.gallery-links a{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:7px 10px;text-decoration:none}.gallery-links a:hover{color:var(--gold);border-color:var(--gold)}@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-card img{height:120px}}@media(max-width:700px){.detail-hero{grid-template-columns:1fr}.detail-photo{height:220px}.detail-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -40,459 +40,857 @@
 </div>
 <script>
 const sovietLightTanks = [
- {
-  "name": "МС-1 (Т-18)",
-  "mass": "5,5–5,9 т",
-  "note": "разные серии",
-  "refs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
-   ],
-   [
-    "Энциклопедия России",
-    "https://encyclopaedia-russia.ru/vooruzheniya/ms-1/"
-   ]
-  ],
-  "armor": "16 / 16 / 16 мм",
-  "armorNote": "для корпуса и башни; крыша и днище — 8 мм",
-  "armorRefs": [["Бронетанковая техника Красной Армии, 1939–1945","https://djvu.online/file/vQgUWx7DpY2wH"],["Обозрение отечественной бронетанковой техники","https://djvu.online/file/MkKnN2vWVJ6Fk"],["Battlefield.ru — конструкция МС-1","https://battlefield.ru/content/section/13/123/lang%2Cen/"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:T-18_tanks",
-  "speed": "16,4 км/ч",
-  "speedNote": "по шоссе; в некоторых сводках 16,4–22 км/ч",
-  "speedRefs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
-   ],
-   [
-    "Обозрение отечественной бронетанковой техники",
-    "https://djvu.online/file/MkKnN2vWVJ6Fk"
-   ]
-  ]
- },
- {
-  "name": "Т-26",
-  "mass": "9,4–9,75 т",
-  "note": "однобашенный обр. 1933–1937 гг.",
-  "refs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/about/museum-collection/armament/legkiy-odnobashennyy-tank-t-26-obraztsa-1933-g/"
-   ],
-   [
-    "Отечественные бронированные машины, т. 1",
-    "https://djvu.online/file/YNoJqNzKvDciK"
-   ]
-  ],
-  "armor": "15–20 / 15 / 6–15 мм",
-  "armorNote": "в зависимости от серии; башня обычно 15–20 мм",
-  "armorRefs": [["Музей-заповедник «Царицыно» / Культура.РФ","https://ar.culture.ru/ru/subject/t-26----luchshiy-predvoennyy-tank-sssr"],["Отечественные бронированные машины, т. 1","https://djvu.online/file/YNoJqNzKvDciK"],["ТТХ модификаций Т-26","https://armor.wikisort.org/tank/ru/%D0%A2%D0%B0%D0%BD%D0%BA/%D0%A2-26"]],
-  "img": "https://www.kskdivniy.ru/upload/photos/1582644007.jpg",
-  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/",
-  "speed": "30–32 км/ч",
-  "speedNote": "по шоссе; зависит от модификации",
-  "speedRefs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/about/museum-collection/armament/legkiy-odnobashennyy-tank-t-26-obraztsa-1933-g/"
-   ],
-   [
-    "Лёгкий танк Т-26, ТТХ",
-    "https://armor.photos/Tanks/BeforeWWII/T26/tv1_93.php"
-   ]
-  ]
- },
- {
-  "name": "БТ-2",
-  "mass": "11–11,3 т",
-  "note": "разброс в справочниках",
-  "refs": [
-   [
-    "Танки БТ — таблица ТТХ",
-    "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/13.html"
-   ],
-   [
-    "Бронеколлекция № 1/1996",
-    "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
-   ]
-  ],
-  "armor": "13 / 13 / 10 мм",
-  "armorNote": "башня — 13 мм",
-  "armorRefs": [["Бронеколлекция № 1/1996 — БТ-2 и БТ-5","https://ru.djvu.online/file/BGbRhJ8bWYUbE"],["Armor.photos — БТ-2","https://armor.photos/Tanks/BeforeWWII/tm3_80/"],["Воентех — таблица бронирования БТ-2/БТ-5","https://voentex.ru/storage/library-files/April2019/fcbdce0265a629a28ef65cd2840327ae.pdf#page=18"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:BT-2_tanks",
-  "speed": "51,6 / 72 км/ч",
-  "speedNote": "гусеницы / колёса",
-  "speedRefs": [
-   [
-    "Лёгкий танк БТ-2, М. Коломиец",
-    "https://ru.djvu.online/file/ytdpc4t2IY7mo"
-   ],
-   [
-    "Об искусстве манипулирования историей",
-    "https://flot.com/publications/books/new/tank1.htm"
-   ]
-  ]
- },
- {
-  "name": "БТ-5",
-  "mass": "11,5–11,6 т",
-  "note": "в зависимости от серии",
-  "refs": [
-   [
-    "Бронеколлекция № 1/1996",
-    "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
-   ],
-   [
-    "Отечественные бронированные машины, т. 1",
-    "https://djvu.online/file/YNoJqNzKvDciK"
-   ]
-  ],
-  "armor": "13 / 13 / 10 мм",
-  "armorNote": "башня — 13 мм",
-  "armorRefs": [["Бронеколлекция № 1/1996 — БТ-2 и БТ-5","https://ru.djvu.online/file/BGbRhJ8bWYUbE"],["Armor.photos — БТ-5","https://armor.photos/Tanks/BeforeWWII/tm3_80/"],["Воентех — таблица бронирования БТ-2/БТ-5","https://voentex.ru/storage/library-files/April2019/fcbdce0265a629a28ef65cd2840327ae.pdf#page=18"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:BT-5_tanks",
-  "speed": "53 / 72 км/ч",
-  "speedNote": "гусеницы / колёса",
-  "speedRefs": [
-   [
-    "Армада 15. Танки БТ. Ч. 2",
-    "https://djvu.online/file/LfiOQQ9N3dFZE"
-   ],
-   [
-    "Об искусстве манипулирования историей",
-    "https://flot.com/publications/books/new/tank1.htm"
-   ]
-  ]
- },
- {
-  "name": "БТ-7",
-  "mass": "13–13,9 т",
-  "note": "зависит от модификации",
-  "refs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"
-   ],
-   [
-    "Бронеколлекция № 5/1996",
-    "https://ru.djvu.online/file/XKaAwJFJbMRYL"
-   ]
-  ],
-  "armor": "20 / 13 / 13 мм",
-  "armorNote": "башня — 13–15 мм; щиток механика-водителя — 20 мм",
-  "armorRefs": [["Музей Победы — БТ-7","https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"],["Бронеколлекция № 1/1995 — советские танки Второй мировой","https://djvu.online/file/TCPPyKoeJp2UF"],["Armor.photos — БТ-7","https://armor.photos/Tanks/BeforeWWII/tm3_80/"]],
-  "img": "https://www.kskdivniy.ru/upload/photos/1651735525.jpg",
-  "source": "https://www.kskdivniy.ru/museum/eksponaty/bt-7/",
-  "speed": "52 / 72 км/ч",
-  "speedNote": "гусеницы / колёса",
-  "speedRefs": [
-   [
-    "Музей Победы",
-    "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-goda-sssr/"
-   ],
-   [
-    "Наставление автобронетанковых войск РККА, 1938",
-    "https://djvu.online/file/d394HimDWZ4lX"
-   ]
-  ]
- },
- {
-  "name": "БТ-7М (БТ-8)",
-  "mass": "14,65 т",
-  "note": "",
-  "refs": [
-   [
-    "Отечественные бронированные машины, т. 1",
-    "https://djvu.online/file/YNoJqNzKvDciK"
-   ],
-   [
-    "Музей отечественной военной истории",
-    "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
-   ]
-  ],
-  "armor": "22 / 13 / 13 мм",
-  "armorNote": "башня — 15 мм; лоб корпуса усилен до 22 мм",
-  "armorRefs": [["Бронеколлекция № 5/1996 — БТ-7 и БТ-7М","https://ru.djvu.online/file/XKaAwJFJbMRYL"],["Отечественные бронированные машины, т. 1","https://djvu.online/file/YNoJqNzKvDciK"]],
-  "img": "https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",
-  "source": "https://www.globalsecurity.org/military/world/russia/bt-7m.htm",
-  "speed": "62 / 86 км/ч",
-  "speedNote": "гусеницы / колёса; музейная сводка приводит 50 / 72 км/ч",
-  "speedRefs": [
-   [
-    "Отечественные бронированные машины, т. 1",
-    "https://djvu.online/file/YNoJqNzKvDciK"
-   ],
-   [
-    "Альбом характеристик БТ-7М, 1940",
-    "https://www.military-references.com/wp-content/uploads/books/tanks/ussr/bt-7/%D0%91%D0%A2_7%D0%9C_%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B9_%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B5%D0%B9_%D0%B8_%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0_%D1%82%D0%B0%D0%BD%D0%BA%D0%B0_1940.pdf"
-   ],
-   [
-    "Музей отечественной военной истории",
-    "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
-   ]
-  ]
- },
- {
-  "name": "Т-37А",
-  "mass": "3,2 т",
-  "note": "",
-  "refs": [
-   [
-    "Обозрение отечественной бронетанковой техники",
-    "https://djvu.online/file/MkKnN2vWVJ6Fk"
-   ],
-   [
-    "Бронеколлекция № 1/1995",
-    "https://djvu.online/file/TCPPyKoeJp2UF"
-   ]
-  ],
-  "armor": "8–10 / 6–9 / 6 мм",
-  "armorNote": "ранние/поздние листы; башня — до 8–9 мм; крыша и днище — 4 мм",
-  "armorRefs": [["Бронетанковая техника Красной Армии, 1939–1945","https://djvu.online/file/vQgUWx7DpY2wH"],["Обозрение отечественной бронетанковой техники","https://djvu.online/file/MkKnN2vWVJ6Fk"],["Т-37А — конструкция корпуса и башни","https://fishki.net/2268140-tank-t-37a.html"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum,_Kubinka_(26645904419).jpg",
-  "speed": "40 / 6 км/ч",
-  "speedNote": "суша / вода",
-  "speedRefs": [
-   [
-    "Музей отечественной военной истории",
-    "https://www.kskdivniy.ru/museum/eksponaty/t-37a/"
-   ],
-   [
-    "Военная литература — Войска спецназначения",
-    "https://militera.lib.ru/h/nenahov1/03.html"
-   ]
-  ]
- },
- {
-  "name": "Т-38",
-  "mass": "3,3 т",
-  "note": "",
-  "refs": [
-   [
-    "Бронетанковая техника Красной Армии 1939–1945",
-    "https://djvu.online/file/vQgUWx7DpY2wH"
-   ],
-   [
-    "М. Барятинский — Бронетанковая техника Красной Армии",
-    "https://loveread.ec/read_book.php?id=77237&p=8"
-   ]
-  ],
-  "armor": "9 / 9 / 9 мм",
-  "armorNote": "башня — 9 мм; крыша — 6 мм, днище — 4 мм",
-  "armorRefs": [["Бронетанковая техника Красной Армии, 1939–1945","https://djvu.online/file/vQgUWx7DpY2wH"],["М. Барятинский — Бронетанковая техника СССР 1939–1945","https://knigogid.com/__bgate?r=%2Fbooks%2Fother-literature%2Fperiodicheskie-izdaniya%2Fpage-5-269435-m-baryatinskii-bronetankovaya-tehnika-sssr-1939--1945.html"],["Т-38, ТТХ и описание","https://ru.scribd.com/document/1016956723/uaO-O-%C3%9F-i-Oa-uO-NOa-oa-ONO-a-eOa%C3%9F-CO-1939-1945-royallib-com"]],
-  "img": "https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:T-38_tanks",
-  "speed": "40 / 6 км/ч",
-  "speedNote": "шоссе / вода",
-  "speedRefs": [
-   [
-    "Музей отечественной военной истории",
-    "https://www.kskdivniy.ru/museum/eksponaty/t-38/"
-   ],
-   [
-    "Зимняя война: работа над ошибками",
-    "https://www.rulit.me/books/zimnyaya-vojna-rabota-nad-oshibkami-aprel-maj-1940-g-read-265107-50.html"
-   ]
-  ]
- },
- {
-  "name": "Т-40",
-  "mass": "5,5 т",
-  "note": "",
-  "refs": [
-   [
-    "Бронетанковая техника Красной Армии 1939–1945",
-    "https://djvu.online/file/vQgUWx7DpY2wH"
-   ],
-   [
-    "Лёгкие танки семейства Т-40",
-    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
-   ]
-  ],
-  "armor": "10–13 / 10–13 / 9 мм",
-  "armorNote": "лоб кабины — 13 мм, нос — 10 мм; бортовые ниши — 10 мм; башня — 10 мм",
-  "armorRefs": [["Е. Прочко — Лёгкие танки Т-40 и Т-60","https://www.rulit.me/books/legkie-tanki-t-40-i-t-60-read-431413-3.html"],["М. Мощанский — Танк-амфибия. Семейство Т-40","https://military.wikireading.ru/91153"],["Бронетехника — Т-40","https://bronetehnika.narod.ru/t40/t40.html"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:T-40_tanks",
-  "speed": "50 / 6 км/ч",
-  "speedNote": "суша / вода; для сухопутного Т-40С скорость иная",
-  "speedRefs": [
-   [
-    "Лёгкие танки семейства Т-40, И. Мощанский",
-    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
-   ],
-   [
-    "ТиВ, № 3, 1999",
-    "https://www.step-into-the-future.ru/news/download/TiV%201999%20%E2%84%9603.pdf#page=29"
-   ]
-  ]
- },
- {
-  "name": "Т-30",
-  "mass": "5,5–5,6 т",
-  "note": "разброс в справочниках",
-  "refs": [
-   [
-    "Лёгкие танки семейства Т-40",
-    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
-   ],
-   [
-    "Танки — смертники Великой Отечественной",
-    "https://ru.djvu.online/file/E0anyR6xJaoX0"
-   ]
-  ],
-  "armor": "15 / 15 / 15 мм",
-  "armorNote": "подбашенная коробка — 20 мм; сухопутная модификация с прямым кормовым листом",
-  "armorRefs": [["Бронетанковая техника СССР, 1939–1945 — Т-30","https://military.wikireading.ru/56123"],["Лёгкие танки семейства Т-40","https://ru.djvu.online/file/yUZKpGsk2iX1s"]],
-  "img": "https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",
-  "source": "https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv",
-  "speed": "45 км/ч",
-  "speedNote": "по шоссе; сухопутная версия",
-  "speedRefs": [
-   [
-    "Обозрение отечественной бронетанковой техники — Т-30",
-    "https://tech.wikireading.ru/7466"
-   ],
-   [
-    "Лёгкие танки семейства Т-40, И. Мощанский",
-    "https://ru.djvu.online/file/yUZKpGsk2iX1s"
-   ]
-  ]
- },
- {
-  "name": "Т-50",
-  "mass": "14–14,5 т",
-  "note": "",
-  "refs": [
-   [
-    "Обозрение отечественной бронетанковой техники",
-    "https://djvu.online/file/MkKnN2vWVJ6Fk"
-   ],
-   [
-    "Отечественные бронированные машины, т. 1",
-    "https://djvu.online/file/YNoJqNzKvDciK"
-   ]
-  ],
-  "armor": "37 / 37 / 25–37 мм",
-  "armorNote": "башня — 15–37 мм; усиленная защита отдельных участков",
-  "armorRefs": [["Бронетанковая техника СССР, 1939–1945 — Т-50","https://www.universalinternetlibrary.ru/book/98126/chitat_knigu.shtml"],["Отечественные бронированные машины, т. 1","https://djvu.online/file/YNoJqNzKvDciK"],["Бронетанковая техника СССР, 1939–1945","https://ru.scribd.com/document/1016956723/uaO-O-%C3%9F-i-Oa-uO-NOa-oa-ONO-a-eOa%C3%9F-CO-1939-1945-royallib-com"]],
-  "img": "https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",
-  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/",
-  "speed": "50–52 км/ч",
-  "speedNote": "справочники дают 50 или 52 км/ч",
-  "speedRefs": [
-   [
-    "Отечественные бронированные машины, т. 2",
-    "https://djvu.online/file/q6KgbMQ3EjNmr"
-   ],
-   [
-    "Россия и СССР в войнах XX века",
-    "https://www.rus-sky.com/history/library/w/w091.htm"
-   ]
-  ]
- },
- {
-  "name": "Т-60",
-  "mass": "5,8–6,5 т",
-  "note": "масса менялась по годам выпуска и усилению брони",
-  "refs": [
-   [
-    "Танки — смертники Великой Отечественной",
-    "https://ru.djvu.online/file/E0anyR6xJaoX0"
-   ],
-   [
-    "Отечественные бронированные машины, т. 2",
-    "https://djvu.online/file/q6KgbMQ3EjNmr"
-   ]
-  ],
-  "armor": "20–35 / 15 / 15–25 мм",
-  "armorNote": "лоб — 20–35 мм в зависимости от серии; башня — 15–25 мм; усиленные варианты имели экраны",
-  "armorRefs": [["Ю. Пашолок — Т-60 и машины на его базе","https://ru.djvu.online/file/hgnMIjPhYr2Bv"],["Оружие Победы — Т-60","https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"],["Танковая мощь СССР. Часть 2","https://www.universalinternetlibrary.ru/book/62796/chitat_knigu.shtml"]],
-  "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",
-  "source": "https://commons.wikimedia.org/wiki/Category:T-60_tanks",
-  "speed": "42–44 км/ч",
-  "speedNote": "разброс в справочниках и испытательных данных",
-  "speedRefs": [
-   [
-    "Оружие Победы — Т-60",
-    "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"
-   ],
-   [
-    "ТиВ, № 3, 1999",
-    "https://www.step-into-the-future.ru/news/download/TiV%201999%20%E2%84%9603.pdf#page=29"
-   ]
-  ]
- },
- {
-  "name": "Т-70",
-  "mass": "9,2 т",
-  "note": "",
-  "refs": [
-   [
-    "Обозрение отечественной бронетанковой техники",
-    "https://djvu.online/file/MkKnN2vWVJ6Fk"
-   ],
-   [
-    "Бронетанковая техника Красной Армии 1939–1945",
-    "https://djvu.online/file/vQgUWx7DpY2wH"
-   ]
-  ],
-  "armor": "35–45 / 15 / 15–25 мм",
-  "armorNote": "башня — 35 мм; лоб корпуса состоит из деталей разной толщины",
-  "armorRefs": [["М. Барятинский — ТТХ Т-70","https://flibusta.club/b/444868/read"],["Оружие Победы — Т-70","https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=84"],["Бронеколлекция № 1/1995","https://djvu.online/file/gL1CuJs9GDoAM"]],
-  "img": "https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",
-  "source": "https://commons.wikimedia.org/wiki/Category:T-70_tanks",
-  "speed": "45 км/ч",
-  "speedNote": "по шоссе",
-  "speedRefs": [
-   [
-    "Отечественные бронированные машины, т. 2",
-    "https://djvu.online/file/q6KgbMQ3EjNmr"
-   ],
-   [
-    "Оружие Победы — Т-70",
-    "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=84"
-   ]
-  ]
- },
- {
-  "name": "Т-80",
-  "mass": "11,3–11,6 т",
-  "note": "в источниках приводятся разные значения",
-  "refs": [
-   [
-    "Танки — смертники Великой Отечественной",
-    "https://ru.djvu.online/file/E0anyR6xJaoX0"
-   ],
-   [
-    "Отечественные бронированные машины, т. 2",
-    "https://djvu.online/file/q6KgbMQ3EjNmr"
-   ]
-  ],
-  "armor": "35–45 / 25 / 15–25 мм",
-  "armorNote": "башня: лоб 35 мм, борта 35 мм; крыша — 10–15 мм",
-  "armorRefs": [["Т-80 (лёгкий танк) — схема бронирования","https://ru.wikipedia.org/wiki/%D0%A2-80_%28%D0%BB%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%82%D0%B0%D0%BD%D0%BA%29"],["Отечественные бронированные машины, т. 2","https://djvu.online/file/q6KgbMQ3EjNmr"],["Обозрение отечественной бронетанковой техники","https://djvu.online/file/MkKnN2vWVJ6Fk"]],
-  "img": "https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",
-  "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/",
-  "speed": "45 км/ч",
-  "speedNote": "по шоссе",
-  "speedRefs": [
-   [
-    "Отечественные бронированные машины, т. 2",
-    "https://djvu.online/file/q6KgbMQ3EjNmr"
-   ],
-   [
-    "Обозрение отечественной бронетанковой техники",
-    "https://djvu.online/file/MkKnN2vWVJ6Fk"
-   ]
-  ]
- }
-];
+   {
+     "name": "МС-1 (Т-18)",
+     "mass": "5,5–5,9 т",
+     "note": "разные серии",
+     "refs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
+       ],
+       [
+         "Энциклопедия России",
+         "https://encyclopaedia-russia.ru/vooruzheniya/ms-1/"
+       ]
+     ],
+     "armor": "16 / 16 / 16 мм",
+     "armorNote": "для корпуса и башни; крыша и днище — 8 мм",
+     "armorRefs": [
+       [
+         "Бронетанковая техника Красной Армии, 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ],
+       [
+         "Battlefield.ru — конструкция МС-1",
+         "https://battlefield.ru/content/section/13/123/lang%2Cen/"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/a/ab/T-18_%28MS-1%29_%E2%80%93_Kubinka_Tank_Museum_%2824124857618%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:T-18_tanks",
+     "speed": "16,4 км/ч",
+     "speedNote": "по шоссе; в некоторых сводках 16,4–22 км/ч",
+     "speedRefs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
+       ],
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ]
+     ],
+     "armament": "37-мм пушка Гочкиса / Гочкис-ПС (ПС-1); пулемёт 6,5 мм Фёдорова на ранних машинах, позднее 7,62-мм ДТ.",
+     "armamentNote": "Варианты вооружения менялись по сериям и в ходе модернизаций.",
+     "armamentRefs": [
+       [
+         "Музей Победы — МС-1",
+         "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-tank-ms-1-t-18-obraztsa-1927-goda-sssr/"
+       ],
+       [
+         "Battlefield.ru — вооружение МС-1",
+         "https://battlefield.ru/content/section/13/123/lang%2Cen/"
+       ],
+       [
+         "Музей отечественной военной истории — МС-1",
+         "https://www.kskdivniy.ru/museum/eksponaty/tank-ms-1-t-18/"
+       ]
+     ]
+   },
+   {
+     "name": "Т-26",
+     "mass": "9,4–9,75 т",
+     "note": "однобашенный обр. 1933–1937 гг.",
+     "refs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/about/museum-collection/armament/legkiy-odnobashennyy-tank-t-26-obraztsa-1933-g/"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ],
+     "armor": "15–20 / 15 / 6–15 мм",
+     "armorNote": "в зависимости от серии; башня обычно 15–20 мм",
+     "armorRefs": [
+       [
+         "Музей-заповедник «Царицыно» / Культура.РФ",
+         "https://ar.culture.ru/ru/subject/t-26----luchshiy-predvoennyy-tank-sssr"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "ТТХ модификаций Т-26",
+         "https://armor.wikisort.org/tank/ru/%D0%A2%D0%B0%D0%BD%D0%BA/%D0%A2-26"
+       ]
+     ],
+     "img": "https://www.kskdivniy.ru/upload/photos/1582644007.jpg",
+     "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/legkiy-pekhotnyy-tank-t-26-odnobashennyy/",
+     "speed": "30–32 км/ч",
+     "speedNote": "по шоссе; зависит от модификации",
+     "speedRefs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/about/museum-collection/armament/legkiy-odnobashennyy-tank-t-26-obraztsa-1933-g/"
+       ],
+       [
+         "Лёгкий танк Т-26, ТТХ",
+         "https://armor.photos/Tanks/BeforeWWII/T26/tv1_93.php"
+       ]
+     ],
+     "armament": "Зависело от серии: двухбашенные — обычно 2 × 7,62-мм ДТ; отдельные ранние варианты — 37-мм пушка (Гочкиса / ПС-1 / ПС-2) и ДТ; однобашенные обр. 1933 г. и позднее — 45-мм 20К и ДТ.",
+     "armamentNote": "Огнемётные варианты семейства OT имели огнемёт вместо основного орудия; это отдельные модификации.",
+     "armamentRefs": [
+       [
+         "The Russian Battlefield — T-26 armament",
+         "https://battlefield.ru/en/tank-development/26-light-tanks/71-t26.html"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "History of War — T-26",
+         "https://www.historyofwar.org/articles/weapons_t-26_light_tank.html"
+       ]
+     ]
+   },
+   {
+     "name": "БТ-2",
+     "mass": "11–11,3 т",
+     "note": "разброс в справочниках",
+     "refs": [
+       [
+         "Танки БТ — таблица ТТХ",
+         "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/13.html"
+       ],
+       [
+         "Бронеколлекция № 1/1996",
+         "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+       ]
+     ],
+     "armor": "13 / 13 / 10 мм",
+     "armorNote": "башня — 13 мм",
+     "armorRefs": [
+       [
+         "Бронеколлекция № 1/1996 — БТ-2 и БТ-5",
+         "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+       ],
+       [
+         "Armor.photos — БТ-2",
+         "https://armor.photos/Tanks/BeforeWWII/tm3_80/"
+       ],
+       [
+         "Воентех — таблица бронирования БТ-2/БТ-5",
+         "https://voentex.ru/storage/library-files/April2019/fcbdce0265a629a28ef65cd2840327ae.pdf#page=18"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/BT-2_in_the_Kubinka_Tank_Museum_02.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:BT-2_tanks",
+     "speed": "51,6 / 72 км/ч",
+     "speedNote": "гусеницы / колёса",
+     "speedRefs": [
+       [
+         "Лёгкий танк БТ-2, М. Коломиец",
+         "https://ru.djvu.online/file/ytdpc4t2IY7mo"
+       ],
+       [
+         "Об искусстве манипулирования историей",
+         "https://flot.com/publications/books/new/tank1.htm"
+       ]
+     ],
+     "armament": "37-мм пушка Б-3 (5К) и 7,62-мм пулемёт ДТ; часть машин выпускалась в пулемётном варианте со спаренными ДА-2 калибра 7,62 мм.",
+     "armamentNote": "На первых машинах встречались отличия по наличию и типу пулемётной установки.",
+     "armamentRefs": [
+       [
+         "Бронеколлекция № 1/1996 — БТ-2 и БТ-5",
+         "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+       ],
+       [
+         "Battlefield.ru — БТ-2",
+         "https://battlefield.ru/ru/component/content/article/24-bt2.html"
+       ],
+       [
+         "Музей отечественной военной истории — БТ-2",
+         "https://www.kskdivniy.ru/museum/eksponaty/bot-bt-2/"
+       ]
+     ]
+   },
+   {
+     "name": "БТ-5",
+     "mass": "11,5–11,6 т",
+     "note": "в зависимости от серии",
+     "refs": [
+       [
+         "Бронеколлекция № 1/1996",
+         "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ],
+     "armor": "13 / 13 / 10 мм",
+     "armorNote": "башня — 13 мм",
+     "armorRefs": [
+       [
+         "Бронеколлекция № 1/1996 — БТ-2 и БТ-5",
+         "https://ru.djvu.online/file/BGbRhJ8bWYUbE"
+       ],
+       [
+         "Armor.photos — БТ-5",
+         "https://armor.photos/Tanks/BeforeWWII/tm3_80/"
+       ],
+       [
+         "Воентех — таблица бронирования БТ-2/БТ-5",
+         "https://voentex.ru/storage/library-files/April2019/fcbdce0265a629a28ef65cd2840327ae.pdf#page=18"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%91%D0%A2-5.jpg/960px-%D0%91%D0%A2-5.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:BT-5_tanks",
+     "speed": "53 / 72 км/ч",
+     "speedNote": "гусеницы / колёса",
+     "speedRefs": [
+       [
+         "Армада 15. Танки БТ. Ч. 2",
+         "https://djvu.online/file/LfiOQQ9N3dFZE"
+       ],
+       [
+         "Об искусстве манипулирования историей",
+         "https://flot.com/publications/books/new/tank1.htm"
+       ]
+     ],
+     "armament": "45-мм танковая пушка 20К обр. 1932 г. и спаренный 7,62-мм пулемёт ДТ.",
+     "armamentNote": "Основная серийная конфигурация.",
+     "armamentRefs": [
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "Battlefield.ru — БТ-5",
+         "https://battlefield.ru/content/view/26/33/lang%2Cen/"
+       ],
+       [
+         "Павлов, Желтов — Танки БТ, вооружение БТ-5",
+         "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/06.html"
+       ]
+     ]
+   },
+   {
+     "name": "БТ-7",
+     "mass": "13–13,9 т",
+     "note": "зависит от модификации",
+     "refs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"
+       ],
+       [
+         "Бронеколлекция № 5/1996",
+         "https://ru.djvu.online/file/XKaAwJFJbMRYL"
+       ]
+     ],
+     "armor": "20 / 13 / 13 мм",
+     "armorNote": "башня — 13–15 мм; щиток механика-водителя — 20 мм",
+     "armorRefs": [
+       [
+         "Музей Победы — БТ-7",
+         "https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"
+       ],
+       [
+         "Бронеколлекция № 1/1995 — советские танки Второй мировой",
+         "https://djvu.online/file/TCPPyKoeJp2UF"
+       ],
+       [
+         "Armor.photos — БТ-7",
+         "https://armor.photos/Tanks/BeforeWWII/tm3_80/"
+       ]
+     ],
+     "img": "https://www.kskdivniy.ru/upload/photos/1651735525.jpg",
+     "source": "https://www.kskdivniy.ru/museum/eksponaty/bt-7/",
+     "speed": "52 / 72 км/ч",
+     "speedNote": "гусеницы / колёса",
+     "speedRefs": [
+       [
+         "Музей Победы",
+         "https://victorymuseum.ru/encyclopedia/technic/bronetankovaya-tekhnika/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-goda-sssr/"
+       ],
+       [
+         "Наставление автобронетанковых войск РККА, 1938",
+         "https://djvu.online/file/d394HimDWZ4lX"
+       ]
+     ],
+     "armament": "45-мм пушка 20К (обр. 1934 г.; с конца 1938 г. — вариант обр. 1938 г.) и спаренный 7,62-мм ДТ; на части машин устанавливались дополнительные зенитный и/или кормовой ДТ.",
+     "armamentNote": "БТ-7А — отдельный артиллерийский вариант с 76,2-мм пушкой КТ-28 и пулемётами ДТ.",
+     "armamentRefs": [
+       [
+         "Музей Победы — БТ-7",
+         "https://victorymuseum.ru/about/museum-collection/armament/legkiy-kolesno-gusenichnyy-tank-bt-7-obraztsa-1935-g/"
+       ],
+       [
+         "Руководство службы БТ-7 (1941)",
+         "https://ru.djvu.online/file/xghHHczDJfr2i"
+       ],
+       [
+         "Павлов, Желтов — Танки БТ",
+         "https://militera.lib.ru/tw/pavlov_zheltov_pavlov/10.html"
+       ]
+     ]
+   },
+   {
+     "name": "БТ-7М (БТ-8)",
+     "mass": "14,65 т",
+     "note": "",
+     "refs": [
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "Музей отечественной военной истории",
+         "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
+       ]
+     ],
+     "armor": "22 / 13 / 13 мм",
+     "armorNote": "башня — 15 мм; лоб корпуса усилен до 22 мм",
+     "armorRefs": [
+       [
+         "Бронеколлекция № 5/1996 — БТ-7 и БТ-7М",
+         "https://ru.djvu.online/file/XKaAwJFJbMRYL"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ],
+     "img": "https://www.globalsecurity.org/military/world/russia/images/bt-7m-image06.jpg",
+     "source": "https://www.globalsecurity.org/military/world/russia/bt-7m.htm",
+     "speed": "62 / 86 км/ч",
+     "speedNote": "гусеницы / колёса; музейная сводка приводит 50 / 72 км/ч",
+     "speedRefs": [
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "Альбом характеристик БТ-7М, 1940",
+         "https://www.military-references.com/wp-content/uploads/books/tanks/ussr/bt-7/%D0%91%D0%A2_7%D0%9C_%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B9_%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B5%D0%B9_%D0%B8_%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0_%D1%82%D0%B0%D0%BD%D0%BA%D0%B0_1940.pdf"
+       ],
+       [
+         "Музей отечественной военной истории",
+         "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
+       ]
+     ],
+     "armament": "45-мм пушка 20К обр. 1934 или 1938 г.; 7,62-мм пулемёты ДТ — обычно спаренный и дополнительный, на части машин устанавливался третий зенитный.",
+     "armamentNote": "Количество пулемётов зависело от комплектации и установки дополнительного вооружения.",
+     "armamentRefs": [
+       [
+         "Музей отечественной военной истории — БТ-7М",
+         "https://www.kskdivniy.ru/museum/eksponaty/bt-7/"
+       ],
+       [
+         "Альбом фотографий, чертежей и характеристик БТ-7М (1940)",
+         "https://www.military-references.com/wp-content/uploads/books/tanks/ussr/bt-7/%D0%91%D0%A2_7%D0%9C_%D0%90%D0%BB%D1%8C%D0%B1%D0%BE%D0%BC_%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B9%2C%20%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B5%D0%B9_%D0%B8_%D1%85%D0%B0%D1%80%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0_%D1%82%D0%B0%D0%BD%D0%BA%D0%B0_1940.pdf"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ]
+   },
+   {
+     "name": "Т-37А",
+     "mass": "3,2 т",
+     "note": "",
+     "refs": [
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ],
+       [
+         "Бронеколлекция № 1/1995",
+         "https://djvu.online/file/TCPPyKoeJp2UF"
+       ]
+     ],
+     "armor": "8–10 / 6–9 / 6 мм",
+     "armorNote": "ранние/поздние листы; башня — до 8–9 мм; крыша и днище — 4 мм",
+     "armorRefs": [
+       [
+         "Бронетанковая техника Красной Армии, 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ],
+       [
+         "Т-37А — конструкция корпуса и башни",
+         "https://fishki.net/2268140-tank-t-37a.html"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2826645904419%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/File:T-37A_%E2%80%982%E2%80%99_-_Patriot_Museum,_Kubinka_(26645904419).jpg",
+     "speed": "40 / 6 км/ч",
+     "speedNote": "суша / вода",
+     "speedRefs": [
+       [
+         "Музей отечественной военной истории",
+         "https://www.kskdivniy.ru/museum/eksponaty/t-37a/"
+       ],
+       [
+         "Военная литература — Войска спецназначения",
+         "https://militera.lib.ru/h/nenahov1/03.html"
+       ]
+     ],
+     "armament": "Один 7,62-мм пулемёт ДТ обр. 1929 г. в башне.",
+     "armamentNote": "Серийный вариант; огнемётные машины на базе Т-37А являлись отдельными переделками.",
+     "armamentRefs": [
+       [
+         "Бронеколлекция № 1/1995 — советские танки Второй мировой",
+         "https://djvu.online/file/TCPPyKoeJp2UF"
+       ],
+       [
+         "Бронетанковая техника Красной Армии, 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "Музей отечественной военной истории — Т-37А",
+         "https://www.kskdivniy.ru/museum/eksponaty/"
+       ]
+     ]
+   },
+   {
+     "name": "Т-38",
+     "mass": "3,3 т",
+     "note": "",
+     "refs": [
+       [
+         "Бронетанковая техника Красной Армии 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "М. Барятинский — Бронетанковая техника Красной Армии",
+         "https://loveread.ec/read_book.php?id=77237&p=8"
+       ]
+     ],
+     "armor": "9 / 9 / 9 мм",
+     "armorNote": "башня — 9 мм; крыша — 6 мм, днище — 4 мм",
+     "armorRefs": [
+       [
+         "Бронетанковая техника Красной Армии, 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "М. Барятинский — Бронетанковая техника СССР 1939–1945",
+         "https://knigogid.com/__bgate?r=%2Fbooks%2Fother-literature%2Fperiodicheskie-izdaniya%2Fpage-5-269435-m-baryatinskii-bronetankovaya-tehnika-sssr-1939--1945.html"
+       ],
+       [
+         "Т-38, ТТХ и описание",
+         "https://ru.scribd.com/document/1016956723/uaO-O-%C3%9F-i-Oa-uO-NOa-oa-ONO-a-eOa%C3%9F-CO-1939-1945-royallib-com"
+       ]
+     ],
+     "img": "https://www.fahrzeugbilder.de/1200/der-amphibische-leichte-spaehpanzer-t-38-137671.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:T-38_tanks",
+     "speed": "40 / 6 км/ч",
+     "speedNote": "шоссе / вода",
+     "speedRefs": [
+       [
+         "Музей отечественной военной истории",
+         "https://www.kskdivniy.ru/museum/eksponaty/t-38/"
+       ],
+       [
+         "Зимняя война: работа над ошибками",
+         "https://www.rulit.me/books/zimnyaya-vojna-rabota-nad-oshibkami-aprel-maj-1940-g-read-265107-50.html"
+       ]
+     ],
+     "armament": "Один 7,62-мм пулемёт ДТ в башне.",
+     "armamentNote": "20-мм пушка ТНШ испытывалась на экспериментальном Т-38, но не стала штатным вооружением серийного танка.",
+     "armamentRefs": [
+       [
+         "Бронетанковая техника Красной Армии, 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "Бронеколлекция 2003 № 1 — Амфибии Красной Армии",
+         "https://www.rulit.me/books/bronekollekciya-2003-read-438292-7.html"
+       ],
+       [
+         "Battlefield.ru — 20-мм пушка ТНШ",
+         "https://battlefield.ru/ru/tank-armaments/35-small-calibres/104-20mm-tnsh.html"
+       ]
+     ]
+   },
+   {
+     "name": "Т-40",
+     "mass": "5,5 т",
+     "note": "",
+     "refs": [
+       [
+         "Бронетанковая техника Красной Армии 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ],
+       [
+         "Лёгкие танки семейства Т-40",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ]
+     ],
+     "armor": "10–13 / 10–13 / 9 мм",
+     "armorNote": "лоб кабины — 13 мм, нос — 10 мм; бортовые ниши — 10 мм; башня — 10 мм",
+     "armorRefs": [
+       [
+         "Е. Прочко — Лёгкие танки Т-40 и Т-60",
+         "https://www.rulit.me/books/legkie-tanki-t-40-i-t-60-read-431413-3.html"
+       ],
+       [
+         "М. Мощанский — Танк-амфибия. Семейство Т-40",
+         "https://military.wikireading.ru/91153"
+       ],
+       [
+         "Бронетехника — Т-40",
+         "https://bronetehnika.narod.ru/t40/t40.html"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg/1024px-T-40_%E2%80%981-045%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421791881%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:T-40_tanks",
+     "speed": "50 / 6 км/ч",
+     "speedNote": "суша / вода; для сухопутного Т-40С скорость иная",
+     "speedRefs": [
+       [
+         "Лёгкие танки семейства Т-40, И. Мощанский",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ],
+       [
+         "ТиВ, № 3, 1999",
+         "https://www.step-into-the-future.ru/news/download/TiV%201999%20%E2%84%9603.pdf#page=29"
+       ]
+     ],
+     "armament": "12,7-мм пулемёт ДШК и спаренный 7,62-мм пулемёт ДТ.",
+     "armamentNote": "Пушечные переделки семейства Т-40 (Т-40С/Т-30) получали 20-мм ШВАК-Т/ТНШ вместо ДШК.",
+     "armamentRefs": [
+       [
+         "WarDrawings — T-40 Model 1940",
+         "https://www.wardrawings.be/WW2/Files/1-Vehicles/Allies/2-USSR/01-LightTanks/T-40/Data/T-40-mod40.htm"
+       ],
+       [
+         "Оружие Победы — Т-38 и Т-40",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=76"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ]
+     ]
+   },
+   {
+     "name": "Т-30",
+     "mass": "5,5–5,6 т",
+     "note": "разброс в справочниках",
+     "refs": [
+       [
+         "Лёгкие танки семейства Т-40",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ],
+       [
+         "Танки — смертники Великой Отечественной",
+         "https://ru.djvu.online/file/E0anyR6xJaoX0"
+       ]
+     ],
+     "armor": "15 / 15 / 15 мм",
+     "armorNote": "подбашенная коробка — 20 мм; сухопутная модификация с прямым кормовым листом",
+     "armorRefs": [
+       [
+         "Бронетанковая техника СССР, 1939–1945 — Т-30",
+         "https://military.wikireading.ru/56123"
+       ],
+       [
+         "Лёгкие танки семейства Т-40",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ]
+     ],
+     "img": "https://photos.smugmug.com/Military/Park-Patriot/i-nsn2DKv/0/LxFSVvGKjdw5h57dvpdFZvW6Gs95DFMWkLbGLBvmJ/XL/ParkPatriot-2019-2021-Part1-024-XL.jpg",
+     "source": "https://www.vitalykuzmin.su/Military/Park-Patriot/i-nsn2DKv",
+     "speed": "45 км/ч",
+     "speedNote": "по шоссе; сухопутная версия",
+     "speedRefs": [
+       [
+         "Обозрение отечественной бронетанковой техники — Т-30",
+         "https://tech.wikireading.ru/7466"
+       ],
+       [
+         "Лёгкие танки семейства Т-40, И. Мощанский",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ]
+     ],
+     "armament": "Ранние машины — 12,7-мм ДШК и 7,62-мм ДТ; часть поздних серийных машин — 20-мм автоматическая пушка ШВАК-Т/ТНШ и спаренный 7,62-мм ДТ.",
+     "armamentNote": "Переход на 20-мм пушку происходил в ходе выпуска; обозначения Т-30 и Т-40 в документах военного времени применялись непоследовательно.",
+     "armamentRefs": [
+       [
+         "Мощанский — Лёгкие танки семейства Т-40",
+         "https://ru.djvu.online/file/yUZKpGsk2iX1s"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "The Russian Battlefield — пушка ТНШ",
+         "https://battlefield.ru/ru/tank-armaments/35-small-calibres/104-20mm-tnsh.html"
+       ]
+     ]
+   },
+   {
+     "name": "Т-50",
+     "mass": "14–14,5 т",
+     "note": "",
+     "refs": [
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ],
+     "armor": "37 / 37 / 25–37 мм",
+     "armorNote": "башня — 15–37 мм; усиленная защита отдельных участков",
+     "armorRefs": [
+       [
+         "Бронетанковая техника СССР, 1939–1945 — Т-50",
+         "https://www.universalinternetlibrary.ru/book/98126/chitat_knigu.shtml"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ],
+       [
+         "Бронетанковая техника СССР, 1939–1945",
+         "https://ru.scribd.com/document/1016956723/uaO-O-%C3%9F-i-Oa-uO-NOa-oa-ONO-a-eOa%C3%9F-CO-1939-1945-royallib-com"
+       ]
+     ],
+     "img": "https://cdn.ruwiki.ru/commonswiki/files/thumb/3/3f/T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg/800px-T-50_%E2%80%9830-204%E2%80%99_-_Patriot_Museum%2C_Kubinka_%2838421789791%29.jpg",
+     "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/sovetskiy-lyegkiy-tank-t-50/",
+     "speed": "50–52 км/ч",
+     "speedNote": "справочники дают 50 или 52 км/ч",
+     "speedRefs": [
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Россия и СССР в войнах XX века",
+         "https://www.rus-sky.com/history/library/w/w091.htm"
+       ]
+     ],
+     "armament": "45-мм танковая пушка обр. 1938 г. и два 7,62-мм пулемёта ДТ (спаренный с пушкой и курсовой в корпусе).",
+     "armamentNote": "Компоновка и число пулемётов подтверждаются справочниками по серийной машине.",
+     "armamentRefs": [
+       [
+         "WarDrawings — T-50",
+         "https://www.wardrawings.be/WW2/Files/1-Vehicles/Allies/2-USSR/01-LightTanks/T-50/Data/T-50.htm"
+       ],
+       [
+         "Оружие Победы — Т-50",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=80"
+       ],
+       [
+         "Отечественные бронированные машины, т. 1",
+         "https://djvu.online/file/YNoJqNzKvDciK"
+       ]
+     ]
+   },
+   {
+     "name": "Т-60",
+     "mass": "5,8–6,5 т",
+     "note": "масса менялась по годам выпуска и усилению брони",
+     "refs": [
+       [
+         "Танки — смертники Великой Отечественной",
+         "https://ru.djvu.online/file/E0anyR6xJaoX0"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ]
+     ],
+     "armor": "20–35 / 15 / 15–25 мм",
+     "armorNote": "лоб — 20–35 мм в зависимости от серии; башня — 15–25 мм; усиленные варианты имели экраны",
+     "armorRefs": [
+       [
+         "Ю. Пашолок — Т-60 и машины на его базе",
+         "https://ru.djvu.online/file/hgnMIjPhYr2Bv"
+       ],
+       [
+         "Оружие Победы — Т-60",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"
+       ],
+       [
+         "Танковая мощь СССР. Часть 2",
+         "https://www.universalinternetlibrary.ru/book/62796/chitat_knigu.shtml"
+       ]
+     ],
+     "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/T-60_%E2%80%93_Vadim_Zadorozhny_Tecnical_Museum_%2827191631509%29.jpg",
+     "source": "https://commons.wikimedia.org/wiki/Category:T-60_tanks",
+     "speed": "42–44 км/ч",
+     "speedNote": "разброс в справочниках и испытательных данных",
+     "speedRefs": [
+       [
+         "Оружие Победы — Т-60",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"
+       ],
+       [
+         "ТиВ, № 3, 1999",
+         "https://www.step-into-the-future.ru/news/download/TiV%201999%20%E2%84%9603.pdf#page=29"
+       ]
+     ],
+     "armament": "20-мм автоматическая танковая пушка ТНШ-1 и спаренный 7,62-мм пулемёт ДТ.",
+     "armamentNote": "Самые ранние машины и опытные образцы могли иметь 12,7-мм ДШК до перехода на 20-мм пушку.",
+     "armamentRefs": [
+       [
+         "OnWar — T-60 Model 1941",
+         "https://onwar.com/wwii/tanks/ussr/su038t60m41.html"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Оружие Победы — Т-60",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=82"
+       ]
+     ]
+   },
+   {
+     "name": "Т-70",
+     "mass": "9,2 т",
+     "note": "",
+     "refs": [
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ],
+       [
+         "Бронетанковая техника Красной Армии 1939–1945",
+         "https://djvu.online/file/vQgUWx7DpY2wH"
+       ]
+     ],
+     "armor": "35–45 / 15 / 15–25 мм",
+     "armorNote": "башня — 35 мм; лоб корпуса состоит из деталей разной толщины",
+     "armorRefs": [
+       [
+         "М. Барятинский — ТТХ Т-70",
+         "https://flibusta.club/b/444868/read"
+       ],
+       [
+         "Оружие Победы — Т-70",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=84"
+       ],
+       [
+         "Бронеколлекция № 1/1995",
+         "https://djvu.online/file/gL1CuJs9GDoAM"
+       ]
+     ],
+     "img": "https://parkpatriot.ru/upload/iblock/014/zagruzhennoe-_4_.png",
+     "source": "https://commons.wikimedia.org/wiki/Category:T-70_tanks",
+     "speed": "45 км/ч",
+     "speedNote": "по шоссе",
+     "speedRefs": [
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Оружие Победы — Т-70",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=84"
+       ]
+     ],
+     "armament": "45-мм танковая пушка 20К обр. 1938 г. и спаренный 7,62-мм пулемёт ДТ.",
+     "armamentNote": "Основное вооружение серийного Т-70; Т-70М сохранял ту же пару вооружения.",
+     "armamentRefs": [
+       [
+         "Оружие Победы — Т-70",
+         "https://militera.org/books/pdf/tw/sb_oruzhie-pobedy1975.pdf#page=84"
+       ],
+       [
+         "WarDrawings — T-70 Model 1942",
+         "https://www.wardrawings.be/WW2/Files/1-Vehicles/Allies/2-USSR/01-LightTanks/T-70/Data/T-70-mod42.htm"
+       ],
+       [
+         "Армия России — Т-70",
+         "https://arms-russia.ru/armiya-rossii/tanki/t-70/"
+       ]
+     ]
+   },
+   {
+     "name": "Т-80",
+     "mass": "11,3–11,6 т",
+     "note": "в источниках приводятся разные значения",
+     "refs": [
+       [
+         "Танки — смертники Великой Отечественной",
+         "https://ru.djvu.online/file/E0anyR6xJaoX0"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ]
+     ],
+     "armor": "35–45 / 25 / 15–25 мм",
+     "armorNote": "башня: лоб 35 мм, борта 35 мм; крыша — 10–15 мм",
+     "armorRefs": [
+       [
+         "Т-80 (лёгкий танк) — схема бронирования",
+         "https://ru.wikipedia.org/wiki/%D0%A2-80_%28%D0%BB%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%82%D0%B0%D0%BD%D0%BA%29"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ]
+     ],
+     "img": "https://parkpatriot.ru/upload/iblock/b99/4rfa86mdk7s0wxui51b77lwghk2g1xbz/IMG_1062.jpg",
+     "source": "https://parkpatriot.ru/o-parke/tekhnika-parka/t-80/",
+     "speed": "45 км/ч",
+     "speedNote": "по шоссе",
+     "speedRefs": [
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Обозрение отечественной бронетанковой техники",
+         "https://djvu.online/file/MkKnN2vWVJ6Fk"
+       ]
+     ],
+     "armament": "45-мм полуавтоматическая пушка 20-КМ обр. 1938 г. и спаренный 7,62-мм пулемёт ДТ.",
+     "armamentNote": "Башня позволяла вести огонь пушкой с большими углами возвышения; дополнительного штатного пулемёта не было.",
+     "armamentRefs": [
+       [
+         "Т-80 (лёгкий танк) — раздел «Вооружение»",
+         "https://ru.wikipedia.org/wiki/%D0%A2-80_%28%D0%BB%D1%91%D0%B3%D0%BA%D0%B8%D0%B9_%D1%82%D0%B0%D0%BD%D0%BA%29"
+       ],
+       [
+         "Отечественные бронированные машины, т. 2",
+         "https://djvu.online/file/q6KgbMQ3EjNmr"
+       ],
+       [
+         "Бронеколлекция № 1/1995 — Т-80",
+         "https://ru.djvu.online/file/gL1CuJs9GDoAM"
+       ]
+     ]
+   }
+ ];
 const panel=document.getElementById("panel");
 let activeTab="light", activeCountry="ussr", selectedTank=null;
 
@@ -545,7 +943,7 @@ function renderTankGallery(tank){
 
 function renderTankDetail(tank){
  const sourceLinks=function(items){return items.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer">'+(i+1)+'. '+ref[0]+'</a>';}).join('');};
- panel.innerHTML='<section class="vehicle-detail"><div class="detail-nav"><button type="button" class="back-button" id="back-to-list">← Назад</button><div><div class="detail-kicker">Карточка боевой машины</div><h2 class="detail-heading">'+tank.name+'</h2></div></div><div class="detail-hero"><img class="detail-photo" src="'+tank.img+'" alt="'+tank.name+'" referrerpolicy="no-referrer"><div class="detail-stats"><div class="detail-stat"><div class="detail-stat-label">Боевая масса</div><div class="detail-stat-value">'+tank.mass+'</div><div class="detail-note">'+(tank.note||'')+'</div></div><div class="detail-stat"><div class="detail-stat-label">Максимальная скорость</div><div class="detail-stat-value">'+tank.speed+'</div><div class="detail-note">'+tank.speedNote+'</div></div><div class="detail-stat"><div class="detail-stat-label">Бронирование, лоб / борт / корма</div><div class="detail-stat-value">'+tank.armor+'</div><div class="detail-note">'+tank.armorNote+'</div></div></div></div><div class="detail-section"><h3>Источники — масса</h3><div class="detail-sources">'+sourceLinks(tank.refs)+'</div></div><div class="detail-section"><h3>Источники — скорость</h3><div class="detail-sources">'+sourceLinks(tank.speedRefs)+'</div></div><div class="detail-section"><h3>Источники — бронирование</h3><div class="detail-sources">'+sourceLinks(tank.armorRefs)+'</div></div><div class="detail-section"><a href="'+tank.source+'" target="_blank" rel="noopener noreferrer">Источник основной фотографии</a></div>'+renderTankGallery(tank)+'</section>';
+ panel.innerHTML='<section class="vehicle-detail"><div class="detail-nav"><button type="button" class="back-button" id="back-to-list">← Назад</button><div><div class="detail-kicker">Карточка боевой машины</div><h2 class="detail-heading">'+tank.name+'</h2></div></div><div class="detail-hero"><img class="detail-photo" src="'+tank.img+'" alt="'+tank.name+'" referrerpolicy="no-referrer"><div class="detail-stats"><div class="detail-stat"><div class="detail-stat-label">Боевая масса</div><div class="detail-stat-value">'+tank.mass+'</div><div class="detail-note">'+(tank.note||'')+'</div></div><div class="detail-stat"><div class="detail-stat-label">Максимальная скорость</div><div class="detail-stat-value">'+tank.speed+'</div><div class="detail-note">'+tank.speedNote+'</div></div><div class="detail-stat"><div class="detail-stat-label">Бронирование, лоб / борт / корма</div><div class="detail-stat-value">'+tank.armor+'</div><div class="detail-note">'+tank.armorNote+'</div></div></div></div><div class="detail-section"><h3>Источники — масса</h3><div class="detail-sources">'+sourceLinks(tank.refs)+'</div></div><div class="detail-section"><h3>Источники — скорость</h3><div class="detail-sources">'+sourceLinks(tank.speedRefs)+'</div></div><div class="detail-section"><h3>Вооружение</h3><p class="armament-description">'+tank.armament+'</p><div class="detail-note">'+tank.armamentNote+'</div></div><div class="detail-section"><h3>Источники — вооружение</h3><div class="detail-sources">'+sourceLinks(tank.armamentRefs)+'</div></div><div class="detail-section"><h3>Источники — бронирование</h3><div class="detail-sources">'+sourceLinks(tank.armorRefs)+'</div></div><div class="detail-section"><a href="'+tank.source+'" target="_blank" rel="noopener noreferrer">Источник основной фотографии</a></div>'+renderTankGallery(tank)+'</section>';
  document.getElementById('back-to-list').addEventListener('click',function(){selectedTank=null;renderPanel();});
  panel.querySelectorAll('[data-gallery-kind]').forEach(function(button){button.addEventListener('click',function(){panel.querySelectorAll('[data-gallery-kind]').forEach(function(item){item.setAttribute('aria-pressed',String(item===button));});loadTankGallery(tank,button.dataset.galleryKind);});});
  loadTankGallery(tank,'photos');
@@ -557,9 +955,9 @@ function renderPanel(){
   panel.innerHTML='<div class="empty-message">В этом разделе пока нет техники.</div>';return;
  }
  const rows=sovietLightTanks.map(function(tank,index){
-  return '<tr class="vehicle-row" data-tank-index="'+index+'" tabindex="0" role="button" aria-label="Открыть карточку: '+tank.name+'"><td><div class="vehicle-name">'+tank.name+'</div></td><td><div class="vehicle-mass">'+tank.mass+'</div><div class="mass-sources">Источники: '+tank.refs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div>'+(tank.note?'<span class="vehicle-index">'+tank.note+'</span>':'')+'</td><td><div class="vehicle-mass">'+tank.speed+'</div><div class="mass-sources">Источники: '+tank.speedRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.speedNote+'</span></td><td><div class="vehicle-mass">'+tank.armor+'</div><div class="mass-sources">Источники: '+tank.armorRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.armorNote+'</span></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
+  return '<tr class="vehicle-row" data-tank-index="'+index+'" tabindex="0" role="button" aria-label="Открыть карточку: '+tank.name+'"><td><div class="vehicle-name">'+tank.name+'</div></td><td><div class="vehicle-mass">'+tank.mass+'</div><div class="mass-sources">Источники: '+tank.refs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div>'+(tank.note?'<span class="vehicle-index">'+tank.note+'</span>':'')+'</td><td><div class="vehicle-mass">'+tank.speed+'</div><div class="mass-sources">Источники: '+tank.speedRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.speedNote+'</span></td><td><div class="vehicle-mass">'+tank.armor+'</div><div class="mass-sources">Источники: '+tank.armorRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div><span class="vehicle-index">'+tank.armorNote+'</span></td><td><div class="vehicle-mass armament-cell">'+tank.armament+'</div><div class="mass-sources">Источники: '+tank.armamentRefs.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer" title="'+ref[0]+'">'+(i+1)+'</a>';}).join(' · ')+'</div></td><td><a class="vehicle-image-link" href="'+tank.source+'" target="_blank" rel="noopener noreferrer" aria-label="Открыть источник фотографии: '+tank.name+'"><img class="vehicle-image" src="'+tank.img+'" alt="'+tank.name+'" loading="lazy" referrerpolicy="no-referrer"></a></td></tr>';
  }).join("");
- panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Боевая масса</th><th>Максимальная скорость</th><th>Бронирование (лоб / борт / корма)</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+ panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Боевая масса</th><th>Максимальная скорость</th><th>Бронирование (лоб / борт / корма)</th><th>Вооружение</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
  panel.querySelectorAll('.vehicle-row').forEach(function(row){
   const openCard=function(){selectedTank=sovietLightTanks[Number(row.dataset.tankIndex)];renderPanel();};
   row.addEventListener('click',function(event){if(event.target.closest('a'))return;openCard();});
