@@ -515,21 +515,27 @@ const tankGallerySearch = {
 function escapeGalleryText(value){return String(value||'').replace(/[&<>"']/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch];});}
 async function loadTankGallery(tank,kind){
  const gallery=tankGallerySearch[tank.name],host=document.getElementById('tank-gallery-grid'),status=document.getElementById('tank-gallery-status');if(!gallery||!host||!status)return;
- status.textContent=kind==='drawings'?'Ищем чертежи и схемы в Wikimedia Commons…':'Сначала ищем виды сверху, затем остальные ракурсы в Wikimedia Commons…';host.innerHTML='';
+ status.textContent=kind==='drawings'?'Ищем чертежи и схемы танка…':'Ищем фотографии именно этой модели танка…';host.innerHTML='';
  try{
-  const terms=kind==='drawings'?[gallery.drawings]:[gallery.photos+' top view overhead',gallery.photos],collected=[],seen=new Set();
+  const modelQuery=gallery.photos+' tank';
+  const terms=kind==='drawings'?[gallery.drawings+' tank']: [modelQuery+' top view',modelQuery];
+  const collected=[],seen=new Set(),aviation=/\b(aircraft|airplane|airplanes|aeroplane|aeroplanes|aviation|helicopter|helicopters|fighter|bomber|bombers|jet|propeller|warplane|seaplane|glider|biplane|triplane)\b/i;
   for(const term of terms){
-   const params=new URLSearchParams({action:'query',generator:'search',gsrsearch:'filetype:bitmap '+term,gsrnamespace:'6',gsrlimit:'50',prop:'imageinfo',iiprop:'url',iiurlwidth:'720',format:'json',origin:'*'});
+   const params=new URLSearchParams({action:'query',generator:'search',gsrsearch:'filetype:bitmap '+term+' -aircraft -airplane -aviation -helicopter -fighter -bomber',gsrnamespace:'6',gsrlimit:'50',prop:'imageinfo|categories',iiprop:'url',iiurlwidth:'720',cllimit:'20',format:'json',origin:'*'});
    const response=await fetch('https://commons.wikimedia.org/w/api.php?'+params.toString());if(!response.ok)continue;
    const data=await response.json(),pages=Object.values(data.query&&data.query.pages||{});
-   pages.forEach(function(page){if(page.imageinfo&&page.imageinfo[0]&&page.imageinfo[0].thumburl&&!seen.has(page.title)){seen.add(page.title);collected.push(page);}});
-   if(kind==='drawings'&&collected.length>=50)break;
+   pages.forEach(function(page){
+    if(!page.imageinfo||!page.imageinfo[0]||!page.imageinfo[0].thumburl||seen.has(page.title))return;
+    const title=page.title.replace(/^File:/,''),categoryNames=(page.categories||[]).map(function(category){return category.title||'';}).join(' ');
+    if(aviation.test(title)||aviation.test(categoryNames))return;
+    seen.add(page.title);collected.push(page);
+   });
    if(collected.length>=50)break;
   }
-  if(!collected.length){status.textContent='Изображения по запросу не найдены. Откройте полный поиск Wikimedia Commons.';return;}
+  if(!collected.length){status.textContent='Не найдено изображений, прошедших фильтр по этой модели. Откройте полный поиск Commons — он может содержать дополнительные материалы.';return;}
   host.innerHTML=collected.slice(0,50).map(function(page){const info=page.imageinfo[0],fileUrl='https://commons.wikimedia.org/wiki/'+encodeURIComponent(page.title.replace(/ /g,'_'));return '<a class="gallery-card" href="'+fileUrl+'" target="_blank" rel="noopener noreferrer"><img src="'+escapeGalleryText(info.thumburl)+'" alt="'+escapeGalleryText(page.title.replace(/^File:/,''))+'" loading="lazy"><div class="gallery-caption">'+escapeGalleryText(page.title.replace(/^File:/,''))+'</div></a>';}).join('');
-  status.textContent='Найдено файлов: '+Math.min(collected.length,50)+'. Сначала показаны совпадения по виду сверху (если они есть), затем остальные ракурсы. Нажмите на изображение, чтобы открыть оригинал, автора и лицензию.';
- }catch(error){status.textContent='Автозагрузка изображений недоступна. Используйте ссылки на полный поиск и категорию Commons ниже.';}
+  status.textContent='Показано файлов: '+Math.min(collected.length,50)+'. Авиационные файлы отфильтрованы по названию и категориям. Проверяйте подпись и оригинальную страницу файла перед использованием.';
+ }catch(error){status.textContent='Не удалось загрузить изображения автоматически. Используйте поиск Wikimedia Commons ниже.';}
 }
 function renderTankGallery(tank){
  const g=tankGallerySearch[tank.name];if(!g)return '';
