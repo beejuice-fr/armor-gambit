@@ -1559,6 +1559,37 @@ const germanLightTanks = [
     "source": "https://commons.wikimedia.org/wiki/File:Panzer_II_L.JPG"
   },
   {
+    "name": "VK 16.02 Leopard",
+    "mass": "21,9 т",
+    "note": "проект тяжёлого разведывательного танка; построен полноразмерный деревянный макет, металлический прототип не завершён",
+    "speed": "45 км/ч",
+    "speedNote": "реалистичная расчётная скорость; до 60 км/ч указывалось как максимальная проектная",
+    "armor": "50 / 30 / 30 мм",
+    "armorNote": "лоб / борт / корма; лобовой лист наклонён примерно на 50°; общий диапазон толщин 16–50 мм",
+    "armament": "проектное вооружение: 50-мм KwK 39/1 L/60 и 7,92-мм MG 42",
+    "armamentNote": "параметры относятся к проекту, машина с этим вооружением не была построена",
+    "armamentItems": [
+      "50-мм KwK 39/1 L/60 (проект)",
+      "7,92-мм MG 42 (проект)"
+    ],
+    "refs": [
+      ["Tank Encyclopedia — проект и масса", "https://tanks-encyclopedia.com/ww2-german-prototypes/gefechtsaufklarer-leopard-vk16-02/"],
+      ["Tank Archives — история проекта", "https://www.tankarchives.com/2013/10/world-of-tanks-history-section-vk-1602.html"]
+    ],
+    "speedRefs": [
+      ["Tank Encyclopedia — расчётная скорость", "https://tanks-encyclopedia.com/ww2-german-prototypes/gefechtsaufklarer-leopard-vk16-02/"],
+      ["Tank Archives — история проекта", "https://www.tankarchives.com/2013/10/world-of-tanks-history-section-vk-1602.html"]
+    ],
+    "armorRefs": [
+      ["Tank Encyclopedia — схема бронирования", "https://tanks-encyclopedia.com/ww2-german-prototypes/gefechtsaufklarer-leopard-vk16-02/"]
+    ],
+    "armamentRefs": [
+      ["Tank Encyclopedia — проектное вооружение", "https://tanks-encyclopedia.com/ww2-german-prototypes/gefechtsaufklarer-leopard-vk16-02/"]
+    ],
+    "img": "https://www.tanks-encyclopedia.com/wp-content/uploads/2016/07/Leopard-3-View-1-624x1024.png",
+    "source": "https://tanks-encyclopedia.com/ww2-german-prototypes/gefechtsaufklarer-leopard-vk16-02/"
+  },
+  {
     "name": "Panzer 35(t)",
     "mass": "10,5 т",
     "note": "чехословацкая разработка Škoda; принята Вермахтом после оккупации Чехии",
@@ -1734,6 +1765,7 @@ const panel=document.getElementById("panel");
 let activeTab="light", activeCountry="ussr", selectedTank=null;
 
 const tankGallerySearch = {
+ "VK 16.02 Leopard":{photos:"VK 16.02 Leopard German reconnaissance tank",drawings:"VK 16.02 Leopard Panzer Tracts three view drawing",category:"VK_16.02_Leopard"},
  "МС-1 (Т-18)":{photos:'T-18 MS-1 Soviet tank',drawings:'T-18 MS-1 tank drawing blueprint plan',category:'T-18_in_the_Verkhnyaya_Pyshma_Tank_Museum'},
  "Т-26":{photos:'T-26 Soviet light tank',drawings:'T-26 Soviet tank drawing blueprint plan',category:'T-26_Model_1933_in_the_Parola_Tank_Museum'},
  "БТ-2":{photos:'BT-2 Soviet tank',drawings:'BT-2 tank drawing blueprint plan',category:'BT-2'},
