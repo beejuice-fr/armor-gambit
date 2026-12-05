@@ -1786,6 +1786,12 @@ function navigateToRoute(tab,country,tank){
 function applyRoute(){
  const route=currentRoute();
  activeTab=route.tab;activeCountry=route.country;selectedTank=null;
+ document.querySelectorAll('.tab').forEach(function(tab){
+  tab.setAttribute('aria-selected',String(tab.dataset.tab===activeTab));
+ });
+ document.querySelectorAll('.filter').forEach(function(filter){
+  filter.setAttribute('aria-pressed',String(filter.dataset.country===activeCountry));
+ });
  if(route.tankName){
   const collection=activeCountry==='germany'?germanLightTanks:activeCountry==='ussr'?sovietLightTanks:[];
   selectedTank=collection.find(function(tank){return tank.name===route.tankName;})||null;
