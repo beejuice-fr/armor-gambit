@@ -1764,6 +1764,37 @@ const germanLightTanks = [
 const panel=document.getElementById("panel");
 let activeTab="light", activeCountry="ussr", selectedTank=null;
 
+function currentRoute(){
+ const parts=window.location.hash.replace(/^#\\/?/,'').split('/').filter(Boolean);
+ const tab=['light','heavy','spg'].includes(parts[0])?parts[0]:'light';
+ const country=['ussr','germany','allies'].includes(parts[1])?parts[1]:'ussr';
+ let tankName=null;
+ if(parts[2]==='tank'&&parts[3]){
+  try{tankName=decodeURIComponent(parts.slice(3).join('/'));}catch(error){tankName=null;}
+ }
+ return {tab:tab,country:country,tankName:tankName};
+}
+function routeHash(tab,country,tank){
+ return '#/'+tab+'/'+country+(tank?'/tank/'+encodeURIComponent(tank.name):'');
+}
+function navigateToRoute(tab,country,tank){
+ const next=routeHash(tab,country,tank);
+ if(window.location.hash!==next)window.location.hash=next;
+ else{const route=currentRoute();activeTab=route.tab;activeCountry=route.country;selectedTank=null;renderPanel();}
+}
+function applyRoute(){
+ const route=currentRoute();
+ activeTab=route.tab;activeCountry=route.country;selectedTank=null;
+ if(route.tankName){
+  const collection=activeCountry==='germany'?germanLightTanks:activeCountry==='ussr'?sovietLightTanks:[];
+  selectedTank=collection.find(function(tank){return tank.name===route.tankName;})||null;
+ }
+ renderPanel();
+}
+if(!window.location.hash){
+ history.replaceState(null,'',window.location.pathname+window.location.search+'#/light/ussr');
+}
+
 const tankGallerySearch = {
  "VK 16.02 Leopard":{photos:"VK 16.02 Leopard German reconnaissance tank",drawings:"VK 16.02 Leopard Panzer Tracts three view drawing",category:"VK_16.02_Leopard"},
  "МС-1 (Т-18)":{photos:'T-18 MS-1 Soviet tank',drawings:'T-18 MS-1 tank drawing blueprint plan',category:'T-18_in_the_Verkhnyaya_Pyshma_Tank_Museum'},
@@ -1847,7 +1878,7 @@ function renderTankGallery(tank){
 function renderTankDetail(tank){
  const sourceLinks=function(items){return items.map(function(ref,i){return '<a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer">'+(i+1)+'. '+ref[0]+'</a>';}).join('');};
  panel.innerHTML='<section class="vehicle-detail"><div class="detail-nav"><button type="button" class="back-button" id="back-to-list">← Назад</button><div><div class="detail-kicker">Карточка боевой машины</div><h2 class="detail-heading">'+tank.name+'</h2></div></div><div class="detail-hero"><img class="detail-photo" src="'+tank.img+'" alt="'+tank.name+'" referrerpolicy="no-referrer"><div class="detail-stats"><div class="detail-stat"><div class="detail-stat-label">Боевая масса</div><div class="detail-stat-value">'+tank.mass+'</div><div class="detail-note">'+(tank.note||'')+'</div></div><div class="detail-stat"><div class="detail-stat-label">Максимальная скорость</div><div class="detail-stat-value">'+tank.speed+'</div><div class="detail-note">'+tank.speedNote+'</div></div><div class="detail-stat"><div class="detail-stat-label">Бронирование, лоб / борт / корма</div><div class="detail-stat-value">'+tank.armor+'</div><div class="detail-note">'+tank.armorNote+'</div></div></div></div><div class="detail-section"><h3>Источники — масса</h3><div class="detail-sources">'+sourceLinks(tank.refs)+'</div></div><div class="detail-section"><h3>Источники — скорость</h3><div class="detail-sources">'+sourceLinks(tank.speedRefs)+'</div></div><div class="detail-section"><h3>Вооружение</h3><p class="armament-description">'+tank.armament+'</p><div class="detail-note">'+tank.armamentNote+'</div></div><div class="detail-section"><h3>Источники — вооружение</h3><div class="detail-sources">'+sourceLinks(tank.armamentRefs)+'</div></div><div class="detail-section"><h3>Источники — бронирование</h3><div class="detail-sources">'+sourceLinks(tank.armorRefs)+'</div></div><div class="detail-section"><a href="'+tank.source+'" target="_blank" rel="noopener noreferrer">Источник основной фотографии</a></div>'+renderTankGallery(tank)+'</section>';
- document.getElementById('back-to-list').addEventListener('click',function(){selectedTank=null;renderPanel();});
+ document.getElementById('back-to-list').addEventListener('click',function(){navigateToRoute(activeTab,activeCountry,null);});
  panel.querySelectorAll('[data-gallery-kind]').forEach(function(button){button.addEventListener('click',function(){panel.querySelectorAll('[data-gallery-kind]').forEach(function(item){item.setAttribute('aria-pressed',String(item===button));});if(tank.name==='МС-1 (Т-18)'){document.getElementById('tank-gallery-status').textContent='Показано материалов: '+(button.dataset.galleryKind==='photos'?ms1CuratedGallery.photos.length:button.dataset.galleryKind==='drawings'?ms1CuratedGallery.drawings.length:ms1CuratedGallery.models.length)+'. Материалы проверены по подписи и источнику; музейные и реставрационные экземпляры отмечены отдельно.';document.getElementById('tank-gallery-grid').innerHTML=renderCuratedMs1Gallery(button.dataset.galleryKind);}else{loadTankGallery(tank,button.dataset.galleryKind);}});});
  if(tank.name==='МС-1 (Т-18)'){document.getElementById('tank-gallery-status').textContent='Показано материалов: '+ms1CuratedGallery.photos.length+'. Материалы проверены по подписи и источнику; музейные и реставрационные экземпляры отмечены отдельно.';document.getElementById('tank-gallery-grid').innerHTML=renderCuratedMs1Gallery('photos');}else{loadTankGallery(tank,'photos');}
  panel.querySelector('.detail-photo').addEventListener('error',function(){this.alt='Фотография недоступна: '+tank.name;});
@@ -1864,7 +1895,7 @@ function renderPanel(){
  }).join("");
  panel.innerHTML='<div class="vehicle-table-wrap"><table class="vehicle-table"><thead><tr><th>Название танка</th><th>Боевая масса</th><th>Максимальная скорость</th><th>Бронирование (лоб / борт / корма)</th><th>Вооружение</th><th>Фотография</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
  panel.querySelectorAll('.vehicle-row').forEach(function(row){
-  const openCard=function(){selectedTank=activeTanks[Number(row.dataset.tankIndex)];renderPanel();};
+  const openCard=function(){navigateToRoute(activeTab,activeCountry,activeTanks[Number(row.dataset.tankIndex)]);};
   row.addEventListener('click',function(event){if(event.target.closest('a'))return;openCard();});
   row.addEventListener('keydown',function(event){if(event.key==='Enter'||event.key===' '){event.preventDefault();openCard();}});
  });
@@ -1873,12 +1904,11 @@ function renderPanel(){
  });
 }
 document.querySelectorAll(".tab").forEach(function(tab){tab.addEventListener("click",function(){
- document.querySelectorAll(".tab").forEach(function(item){item.setAttribute("aria-selected",String(item===tab));});
- activeTab=tab.dataset.tab;renderPanel();
+ navigateToRoute(tab.dataset.tab,activeCountry,null);
 });});
 document.querySelectorAll(".filter").forEach(function(filter){filter.addEventListener("click",function(){
- document.querySelectorAll(".filter").forEach(function(item){item.setAttribute("aria-pressed",String(item===filter));});
- activeCountry=filter.dataset.country;renderPanel();
+ navigateToRoute(activeTab,filter.dataset.country,null);
 });});
-renderPanel();
+window.addEventListener('hashchange',applyRoute);
+applyRoute();
 </script></body></html>
